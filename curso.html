@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="es" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concept: Crónica Cinematográfica — La Ciudadela Interior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#090B10',
+            'obsidian-card': '#121620',
+            'obsidian-elevated': '#1B2130',
+            ivory: '#F0ECE1',
+            'ivory-muted': '#B5B0A3',
+            gold: '#EBC168',
+            'gold-dim': '#B89242',
+            emerald: '#7FD1A3',
+            stroke: '#2C3242'
+          },
+          fontFamily: {
+            display: ['"Crimson Pro"', 'serif'],
+            sans: ['"Commissioner"', 'sans-serif'],
+            mono: ['"Source Code Pro"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;1,500&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-obsidian text-ivory font-sans antialiased selection:bg-gold selection:text-obsidian">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER MINIMAL FLOTANTE -->
+    <header class="sticky top-0 z-40 bg-obsidian/90 border-b border-stroke backdrop-blur-md">
+      <div class="max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-4">
+          <img src="assets/logo-ciudadela.png" alt="La Ciudadela Interior" class="w-12 h-12 rounded-lg object-cover border border-gold shadow-lg">
+          <span class="font-display text-2xl lg:text-3xl text-ivory">La Ciudadela Interior</span>
+        </a>
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 text-sm text-ivory-muted">
+          <a href="index.html" class="hover:text-gold transition-colors">Introducción</a>
+          <a href="#escena-1" class="text-gold font-semibold border-b-2 border-gold pb-0.5">El Curso</a>
+          <a href="#escena-temario" class="hover:text-gold transition-colors">Temporadas</a>
+          <a href="pago.html" class="hover:text-gold transition-colors">Inscripción</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="pago.html" class="hidden sm:inline-flex items-center px-4 py-2 rounded bg-gold text-obsidian text-xs font-semibold hover:bg-gold-dim transition-colors">Inscribirme · S/ 189</a>
+          <a href="campus.html" class="px-4 py-2 rounded border border-gold text-gold text-xs font-semibold hover:bg-gold hover:text-obsidian transition-colors">Entrar al Campus</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- ESCENA 1: PORTADA WIDESCREEN FULL-BLEED -->
+      <section id="escena-1" class="relative min-h-[640px] flex items-end border-b border-stroke overflow-hidden">
+        <img src="assets/curso/image_1.png" alt="Columnata clásica de la Stoa Poikilé iluminada en oro" class="absolute inset-0 w-full h-full object-cover opacity-60">
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/70 to-obsidian/20"></div>
+        <div class="relative max-w-[1280px] mx-auto w-full px-8 py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-8 flex flex-col gap-5">
+            <span class="self-start px-3.5 py-1.5 rounded-full bg-obsidian-card/85 border border-gold/50 font-mono text-xs uppercase tracking-[0.22em] text-gold">
+              Curso Online de Estoicismo Práctico
+            </span>
+            <div class="flex flex-col gap-2">
+              <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-semibold leading-none text-ivory">
+                La Ciudadela Interior
+              </h1>
+              <p class="font-display italic text-2xl sm:text-3xl lg:text-4xl text-gold leading-tight">
+                Cuando el mundo acelera, tu mente decide la calma
+              </p>
+            </div>
+            <p class="text-lg text-ivory-muted max-w-2xl">
+              Programa completo de <strong class="text-ivory font-semibold">estoicismo aplicado</strong>: 15 episodios cinematográficos, ejercicios diarios de <em>askêsis</em> y evaluaciones cada 3 clases para dominar tus juicios sin reprimir lo que sientes.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+              <a href="#escena-arquero" class="inline-flex items-center gap-2 px-7 py-3.5 rounded bg-gold text-obsidian font-semibold text-sm hover:bg-gold-dim transition-colors">
+                <span>Explorar la experiencia</span>
+                <span class="material-symbols-outlined text-[18px]">play_arrow</span>
+              </a>
+              <a href="#escena-checkout" class="inline-flex items-center gap-2 px-7 py-3.5 rounded border border-stroke bg-obsidian-card/80 text-ivory font-semibold text-sm hover:border-gold transition-colors">
+                <span>Inscribirme · S/ 189</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-4 grid grid-cols-2 gap-3 p-5 rounded-lg bg-obsidian-card/90 border border-stroke">
+            <div><span class="font-mono text-sm text-gold block">15 Clases</span><span class="text-xs text-ivory-muted">Video HD</span></div>
+            <div><span class="font-mono text-sm text-gold block">5 + 3 Quizzes</span><span class="text-xs text-ivory-muted">Cada 3 videos</span></div>
+            <div><span class="font-mono text-sm text-gold block">De por vida</span><span class="text-xs text-ivory-muted">Acceso total</span></div>
+            <div><span class="font-mono text-sm text-gold block">Certificado</span><span class="text-xs text-ivory-muted">Al aprobar</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANNER DIVISOR 1: EPICTETO -->
+      <aside class="relative py-12 border-b border-stroke overflow-hidden bg-obsidian">
+        <img src="assets/curso/image_2.png" alt="Horizonte sereno al amanecer" class="absolute inset-0 w-full h-full object-cover opacity-35">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/65 to-obsidian/90"></div>
+        <div class="relative max-w-[960px] mx-auto px-8 text-center flex flex-col items-center gap-2">
+          <p class="font-display italic text-2xl lg:text-3xl text-ivory leading-snug">
+            «No son las cosas las que nos perturban, sino los juicios que hacemos sobre ellas.»
+          </p>
+          <span class="font-mono text-xs uppercase tracking-widest text-gold">Epicteto · Enquiridión V</span>
+        </div>
+      </aside>
+
+      <!-- ESCENA 2: EL ARQUERO DE CICERÓN (FULL-WIDTH VISUAL OVERLAY) -->
+      <section id="escena-arquero" class="relative min-h-[520px] flex items-center border-b border-stroke overflow-hidden">
+        <img src="assets/curso/image_3.png" alt="Arquero clásico tensando el arco al atardecer" class="absolute inset-0 w-full h-full object-cover opacity-50">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/85 to-transparent"></div>
+        <div class="relative max-w-[1280px] mx-auto w-full px-8 py-16 grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <span class="font-mono text-xs uppercase tracking-[0.2em] text-emerald">Escena I · La Analogía del Arquero</span>
+            <h2 class="font-display text-4xl lg:text-5xl text-ivory leading-tight">
+              Solo controlas tu arco hasta soltar la cuerda
+            </h2>
+            <p class="text-base text-ivory-muted leading-relaxed">
+              Entrenamiento, arco, tensión y puntería son tuyos. El viento y el blanco móvil pertenecen al destino. Aprende a vivir con esta claridad frente a críticas, demoras e imprevistos.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded bg-obsidian-card/90 border border-emerald/40">
+                <span class="font-mono text-xs text-emerald">TU ARCO (CONTROL)</span>
+                <p class="text-sm text-ivory mt-1">Preparación, pausa antes de juzgar y respuesta serena.</p>
+              </div>
+              <div class="p-4 rounded bg-obsidian-card/90 border border-stroke">
+                <span class="font-mono text-xs text-gold">EL VIENTO (DESTINO)</span>
+                <p class="text-sm text-ivory-muted mt-1">Opiniones ajenas, el pasado y resultados externos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANNER DIVISOR 2: MARCO AURELIO -->
+      <aside class="relative py-12 border-b border-stroke overflow-hidden bg-obsidian">
+        <img src="assets/curso/image_4.png" alt="Brote verde emergiendo en muro antiguo de piedra" class="absolute inset-0 w-full h-full object-cover opacity-35">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/65 to-obsidian/90"></div>
+        <div class="relative max-w-[960px] mx-auto px-8 text-center flex flex-col items-center gap-2">
+          <p class="font-display italic text-2xl lg:text-3xl text-ivory leading-snug">
+            «Construye una ciudadela inexpugnable dentro de ti mismo; allí el hombre es invencible.»
+          </p>
+          <span class="font-mono text-xs uppercase tracking-widest text-gold">Marco Aurelio · Meditaciones VIII.48</span>
+        </div>
+      </aside>
+
+      <!-- ESCENA 3: GALERÍA VISUAL DE LOS 4 REFERENTES + LAS 4 VIRTUDES -->
+      <section id="escena-virtudes" class="py-16 border-b border-stroke bg-obsidian">
+        <div class="max-w-[1280px] mx-auto px-8 flex flex-col gap-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-4">
+              <span class="font-mono text-xs uppercase tracking-[0.2em] text-gold">Rigor Filosófico · Sistema Tripartito</span>
+              <h2 class="font-display text-4xl text-ivory">Lógica, Física y Ética para alcanzar la Eudaimonía</h2>
+              <p class="text-base text-ivory-muted">
+                Desmontamos el mito: el estoico no reprime el dolor ni la alegría; filtra cada impresión (<em>Phantasia Kataléptiké</em>) por <strong>Deseo</strong>, <strong>Acción</strong> y <strong>Asentimiento</strong>.
+              </p>
+              <div class="grid grid-cols-2 gap-3 pt-2">
+                <div class="p-4 rounded bg-obsidian-card border border-stroke"><strong class="text-gold block text-sm">Sabiduría (Phrónesis)</strong><span class="text-xs text-ivory-muted">Criterio ante lo indiferente</span></div>
+                <div class="p-4 rounded bg-obsidian-card border border-stroke"><strong class="text-gold block text-sm">Coraje (Andreía)</strong><span class="text-xs text-ivory-muted">Recomponerse y seguir</span></div>
+                <div class="p-4 rounded bg-obsidian-card border border-stroke"><strong class="text-gold block text-sm">Justicia (Dikaiosýne)</strong><span class="text-xs text-ivory-muted">Deber y empatía común</span></div>
+                <div class="p-4 rounded bg-obsidian-card border border-stroke"><strong class="text-gold block text-sm">Templanza (Sophrosýne)</strong><span class="text-xs text-ivory-muted">Dominio de impulsos</span></div>
+              </div>
+            </div>
+            <div class="lg:col-span-6 rounded-xl overflow-hidden border border-stroke">
+              <img src="assets/curso/image_5.png" alt="Cuatro relieves clásicos de las virtudes" class="w-full aspect-video object-cover">
+            </div>
+          </div>
+
+          <!-- Tira visual de los 4 Referentes -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="relative h-64 rounded-xl overflow-hidden border border-stroke group">
+              <img src="assets/curso/image_6.png" alt="Zenón de Citio" class="w-full h-full object-cover opacity-75">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/40 to-transparent p-5 flex flex-col justify-end">
+                <span class="font-mono text-xs text-gold">01 · ~300 a. C.</span>
+                <h3 class="font-display text-2xl text-ivory">Zenón de Citio</h3>
+                <p class="text-xs text-ivory-muted">Fundador en la Stoa Poikilé.</p>
+              </div>
+            </div>
+            <div class="relative h-64 rounded-xl overflow-hidden border border-stroke">
+              <img src="assets/curso/image_7.png" alt="Lucio Anneo Séneca" class="w-full h-full object-cover opacity-75">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/40 to-transparent p-5 flex flex-col justify-end">
+                <span class="font-mono text-xs text-gold">02 · 4 a. C. – 65 d. C.</span>
+                <h3 class="font-display text-2xl text-ivory">Lucio Anneo Séneca</h3>
+                <p class="text-xs text-ivory-muted">Cartas a Lucilio y brevedad de la vida.</p>
+              </div>
+            </div>
+            <div class="relative h-64 rounded-xl overflow-hidden border border-stroke">
+              <img src="assets/curso/image_8.png" alt="Epicteto" class="w-full h-full object-cover opacity-75">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/40 to-transparent p-5 flex flex-col justify-end">
+                <span class="font-mono text-xs text-gold">03 · 50 – 135 d. C.</span>
+                <h3 class="font-display text-2xl text-ivory">Epicteto</h3>
+                <p class="text-xs text-ivory-muted">Enquiridión y las 3 disciplinas.</p>
+              </div>
+            </div>
+            <div class="relative h-64 rounded-xl overflow-hidden border border-stroke">
+              <img src="assets/curso/image_9.png" alt="Marco Aurelio" class="w-full h-full object-cover opacity-75">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/40 to-transparent p-5 flex flex-col justify-end">
+                <span class="font-mono text-xs text-gold">04 · 121 – 180 d. C.</span>
+                <h3 class="font-display text-2xl text-ivory">Marco Aurelio</h3>
+                <p class="text-xs text-ivory-muted">Meditaciones y ciudadela interior.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANNER DIVISOR 3: SÉNECA -->
+      <aside class="relative py-12 border-b border-stroke overflow-hidden bg-obsidian">
+        <img src="assets/curso/image_10.png" alt="Cuaderno clásico de askêsis y pluma sobre piedra" class="absolute inset-0 w-full h-full object-cover opacity-35">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/65 to-obsidian/90"></div>
+        <div class="relative max-w-[960px] mx-auto px-8 text-center flex flex-col items-center gap-2">
+          <p class="font-display italic text-2xl lg:text-3xl text-ivory leading-snug">
+            «No es que tengamos poco tiempo, sino que perdemos mucho. La vida es suficientemente larga si se invierte bien.»
+          </p>
+          <span class="font-mono text-xs uppercase tracking-widest text-gold">Lucio Anneo Séneca · Sobre la brevedad de la vida</span>
+        </div>
+      </aside>
+
+      <!-- ESCENA 4: STORYBOARD DE LAS 3 TEMPORADAS -->
+      <section id="escena-temario" class="py-16 border-b border-stroke bg-obsidian-card">
+        <div class="max-w-[1280px] mx-auto px-8 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-[0.2em] text-gold">Estructura del Campus</span>
+              <h2 class="font-display text-4xl text-ivory mt-1">3 Temporadas Cinematográficas</h2>
+            </div>
+            <span class="font-mono text-xs text-emerald">Quiz cada 3 videos + Quiz Final de Temporada</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="rounded-xl overflow-hidden bg-obsidian border border-stroke">
+              <img src="assets/curso/image_2.png" alt="Temporada 1" class="w-full h-48 object-cover">
+              <div class="p-6 flex flex-col gap-2">
+                <span class="font-mono text-xs text-gold">TEMPORADA 1 · 6 VIDEOS</span>
+                <h3 class="font-display text-2xl text-ivory">Cimientos y Control Mental</h3>
+                <p class="text-sm text-ivory-muted">Historia, 4 Referentes, Dicotomía del Control, Arquero de Cicerón + Quizzes 1.1, 1.2 y Final.</p>
+              </div>
+            </div>
+            <div class="rounded-xl overflow-hidden bg-obsidian border border-stroke">
+              <img src="assets/curso/image_5.png" alt="Temporada 2" class="w-full h-48 object-cover">
+              <div class="p-6 flex flex-col gap-2">
+                <span class="font-mono text-xs text-gold">TEMPORADA 2 · 6 VIDEOS</span>
+                <h3 class="font-display text-2xl text-ivory">4 Virtudes y 3 Disciplinas</h3>
+                <p class="text-sm text-ivory-muted">Phrónesis, Andreía, Dikaiosýne, Sophrosýne, Simplificación de impresiones + Quizzes 2.1, 2.2 y Final.</p>
+              </div>
+            </div>
+            <div class="rounded-xl overflow-hidden bg-obsidian border border-stroke">
+              <img src="assets/curso/image_7.png" alt="Temporada 3" class="w-full h-48 object-cover">
+              <div class="p-6 flex flex-col gap-2">
+                <span class="font-mono text-xs text-gold">TEMPORADA 3 · 3 VIDEOS</span>
+                <h3 class="font-display text-2xl text-ivory">Práctica Diaria y Kephalaia</h3>
+                <p class="text-sm text-ivory-muted">Convivencia con personas difíciles, Cuaderno Kephalaia, Diario Nocturno + Quiz 3.1 y Certificado.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANNER DIVISOR 4: ZENÓN DE CITIO -->
+      <aside class="relative py-12 border-b border-stroke overflow-hidden bg-obsidian">
+        <img src="assets/curso/image_6.png" alt="Busto clásico en la columnata de Atenas" class="absolute inset-0 w-full h-full object-cover opacity-30">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/65 to-obsidian/90"></div>
+        <div class="relative max-w-[960px] mx-auto px-8 text-center flex flex-col items-center gap-2">
+          <p class="font-display italic text-2xl lg:text-3xl text-ivory leading-snug">
+            «El bienestar se alcanza poco a poco, pero no es poca cosa.»
+          </p>
+          <span class="font-mono text-xs uppercase tracking-widest text-gold">Zenón de Citio · Stoa Poikilé (~300 a. C.)</span>
+        </div>
+      </aside>
+
+      <!-- ESCENA 5: CHECKOUT SOBRE TELÓN DE FONDO -->
+      <section id="escena-checkout" class="relative py-20 overflow-hidden">
+        <img src="assets/curso/image_11.png" alt="Ciudadela iluminada al amanecer" class="absolute inset-0 w-full h-full object-cover opacity-30">
+        <div class="relative max-w-[960px] mx-auto px-8 rounded-2xl bg-obsidian-card/95 border border-gold/40 p-8 lg:p-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div class="flex flex-col gap-3">
+            <span class="font-mono text-xs text-gold uppercase tracking-widest">Acceso de por vida</span>
+            <h2 class="font-display text-4xl text-ivory">Inscríbete hoy</h2>
+            <div class="flex items-baseline gap-3">
+              <span class="font-display text-5xl text-gold">S/ 189</span>
+              <span class="font-mono text-xs text-ivory-muted">Pago único · Perú / LATAM</span>
+            </div>
+            <p class="text-sm text-ivory-muted">Yape, Plin, Visa/Mastercard (Culqi, Mercado Pago, Izipay) y PagoEfectivo con acceso inmediato.</p>
+          </div>
+          <div class="flex flex-col gap-4">
+            <label class="flex items-start gap-2.5 text-xs text-ivory-muted cursor-pointer">
+              <input type="checkbox" class="mt-0.5 rounded border-stroke bg-obsidian text-gold focus:ring-gold">
+              <span>Acepto Términos y Condiciones y Política de Privacidad (Ley N.º 29733).</span>
+            </label>
+            <a href="pago.html" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-gold text-obsidian font-semibold text-sm hover:bg-gold-dim transition-colors">
+              <span>Ir a Métodos de Pago (S/ 189)</span>
+              <span class="material-symbols-outlined text-[18px]">lock</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANNER FINAL: CIERRE ENTRE PAGO Y FOOTER -->
+      <aside class="relative py-14 border-t border-stroke overflow-hidden bg-obsidian">
+        <img src="assets/curso/image_7.png" alt="Pergaminos y lámpara de aceite en estudio clásico" class="absolute inset-0 w-full h-full object-cover opacity-30">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian/95 via-obsidian/70 to-obsidian/95"></div>
+        <div class="relative max-w-[960px] mx-auto px-8 text-center flex flex-col items-center gap-2">
+          <p class="font-display italic text-2xl lg:text-3xl text-ivory leading-snug">
+            «El destino guía al que lo acepta y arrastra al que se resiste.»
+          </p>
+          <span class="font-mono text-xs uppercase tracking-widest text-gold">Cleantes · Citado por Séneca, Epístolas 107.11</span>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="bg-obsidian border-t border-stroke py-8">
+      <div class="max-w-[1280px] mx-auto px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory-muted">
+        <span>La Ciudadela Interior EdTech S.A.C. · RUC: 20609841234 · Lima, Perú</span>
+        <div class="flex gap-5">
+          <span>Términos</span>
+          <span>Privacidad (Ley N.º 29733)</span>
+          <span>Libro de Reclamaciones Virtual</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

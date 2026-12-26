@@ -1,0 +1,1891 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus del Estudiante — La Ciudadela Interior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#795905',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C9A24D',
+        'light-on-primary-container': '#4F3900',
+        'light-secondary': '#2C6A4B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0F1CA',
+        'light-on-secondary-container': '#327051',
+        'light-tertiary': '#445D93',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8EA7E2',
+        'light-on-tertiary-container': '#203B6F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FF',
+        'light-on-background': '#181B23',
+        'light-surface': '#FAF9FF',
+        'light-surface-dim': '#D8D9E5',
+        'light-surface-bright': '#FAF9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FE',
+        'light-surface-container': '#ECEDF9',
+        'light-surface-container-high': '#E6E7F3',
+        'light-surface-container-highest': '#E0E2ED',
+        'light-on-surface': '#181B23',
+        'light-surface-variant': '#EEE1CD',
+        'light-on-surface-variant': '#4E4638',
+        'light-outline': '#7F7666',
+        'light-outline-variant': '#D1C5B2',
+        'light-inverse-surface': '#2D3039',
+        'light-inverse-on-surface': '#EFF0FC',
+        'light-inverse-primary': '#EBC168',
+        'dark-primary': '#EBC168',
+        'dark-on-primary': '#402D00',
+        'dark-primary-container': '#C9A24D',
+        'dark-on-primary-container': '#4F3900',
+        'dark-secondary': '#95D4AF',
+        'dark-on-secondary': '#003822',
+        'dark-secondary-container': '#0E5134',
+        'dark-on-secondary-container': '#84C39E',
+        'dark-tertiary': '#AFC6FF',
+        'dark-on-tertiary': '#102E62',
+        'dark-tertiary-container': '#8EA7E2',
+        'dark-on-tertiary-container': '#203B6F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10131B',
+        'dark-on-background': '#E0E2ED',
+        'dark-surface': '#10131B',
+        'dark-surface-dim': '#10131B',
+        'dark-surface-bright': '#363942',
+        'dark-surface-container-lowest': '#0B0E16',
+        'dark-surface-container-low': '#181B23',
+        'dark-surface-container': '#1C1F28',
+        'dark-surface-container-high': '#272A32',
+        'dark-surface-container-highest': '#32353D',
+        'dark-on-surface': '#E0E2ED',
+        'dark-surface-variant': '#4E4638',
+        'dark-on-surface-variant': '#D1C5B2',
+        'dark-outline': '#9A8F7E',
+        'dark-outline-variant': '#4E4638',
+        'dark-inverse-surface': '#E0E2ED',
+        'dark-inverse-on-surface': '#2D3039',
+        'dark-inverse-primary': '#795905',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <!-- PANTALLA BREVE MIENTRAS SE VERIFICA LA SESIÓN -->
+  <div id="campus-auth-loader" class="min-h-screen flex flex-col items-center justify-center gap-3 p-6 bg-dark-background">
+    <img src="assets/logo-ciudadela.png" alt="Logo La Ciudadela Interior" class="w-14 h-14 rounded-lg border border-dark-primary object-cover">
+    <p class="font-mono text-xs uppercase tracking-widest text-dark-primary">Verificando acceso al Campus...</p>
+  </div>
+
+  <!-- PORTAL DE VERIFICACIÓN DE ACCESO (SUPABASE AUTH + DEMO) -->
+  <section id="campus-auth-gate" hidden aria-labelledby="auth-gate-title" class="min-h-screen bg-dark-background flex items-center justify-center p-6">
+    <div class="w-full max-w-md rounded-xl bg-dark-surface-container border border-dark-outline-variant shadow-2xl overflow-hidden">
+      <div class="p-6 pb-5 border-b border-dark-outline-variant bg-dark-surface-container-lowest flex flex-col items-center text-center gap-3">
+        <a href="index.html" class="inline-flex items-center gap-3 hover:opacity-90 transition-opacity">
+          <img src="assets/logo-ciudadela.png" alt="Logo La Ciudadela Interior" class="w-12 h-12 rounded-lg border border-dark-primary object-cover">
+          <div class="text-left">
+            <p class="font-headline text-title-lg text-dark-on-surface leading-tight">La Ciudadela Interior</p>
+            <p class="font-mono text-[11px] uppercase tracking-wider text-dark-primary">Campus · Estoicismo Práctico</p>
+          </div>
+        </a>
+        <div class="flex flex-col gap-1">
+          <h1 id="auth-gate-title" class="font-headline text-headline-sm text-dark-on-surface">Acceso verificado al Campus</h1>
+          <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+            Inicia sesión o crea tu cuenta para guardar tu progreso, notas y certificado en Supabase.
+          </p>
+        </div>
+      </div>
+
+      <div class="p-6 flex flex-col gap-5">
+        <!-- PESTAÑAS LOGIN / REGISTRO -->
+        <div role="tablist" aria-label="Tipo de acceso" class="grid grid-cols-2 p-1 rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+          <button type="button" id="auth-tab-login" role="tab" aria-selected="true" class="py-2 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-sm transition-colors cursor-pointer">
+            Iniciar sesión
+          </button>
+          <button type="button" id="auth-tab-signup" role="tab" aria-selected="false" class="py-2 rounded-md text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition-colors cursor-pointer">
+            Crear cuenta
+          </button>
+        </div>
+
+        <form id="campus-auth-form" class="flex flex-col gap-3.5" novalidate>
+          <label id="auth-name-wrap" hidden class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Nombre completo</span>
+            <input id="auth-name" type="text" autocomplete="name" placeholder="Ej. Marcelo Robles" class="rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface text-body-md px-3.5 py-2.5 placeholder:text-dark-outline focus:border-dark-primary focus:ring-dark-primary">
+          </label>
+
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Correo electrónico</span>
+            <input id="auth-email" type="email" required autocomplete="email" placeholder="tu@correo.com" class="rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface text-body-md px-3.5 py-2.5 placeholder:text-dark-outline focus:border-dark-primary focus:ring-dark-primary">
+          </label>
+
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Contraseña</span>
+            <input id="auth-password" type="password" required minlength="6" autocomplete="current-password" placeholder="Mínimo 6 caracteres" class="rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface text-body-md px-3.5 py-2.5 placeholder:text-dark-outline focus:border-dark-primary focus:ring-dark-primary">
+          </label>
+
+          <p id="auth-error" hidden class="rounded bg-dark-error-container/50 border border-dark-error/60 px-3.5 py-2 text-body-sm text-dark-on-error-container"></p>
+          <p id="auth-info" hidden class="rounded bg-dark-secondary-container/50 border border-dark-secondary/70 px-3.5 py-2 text-body-sm text-dark-on-secondary-container"></p>
+
+          <button id="auth-submit-btn" type="submit" class="mt-1 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+            <span id="auth-submit-text">Entrar al Campus</span>
+          </button>
+        </form>
+
+        <div class="flex items-center gap-3">
+          <div class="h-px flex-1 bg-dark-outline-variant"></div>
+          <span class="font-mono text-[11px] uppercase tracking-wider text-dark-outline">o vista rápida</span>
+          <div class="h-px flex-1 bg-dark-outline-variant"></div>
+        </div>
+
+        <button id="auth-demo-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded border border-dark-secondary/60 bg-dark-secondary-container/30 text-dark-secondary hover:bg-dark-secondary-container/60 font-label text-label-sm transition-colors cursor-pointer">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+          <span>Entrar como invitado Demo (sin registro)</span>
+        </button>
+
+        <div class="pt-3 border-t border-dark-outline-variant flex items-center justify-between text-xs text-dark-on-surface-variant">
+          <a href="index.html" class="inline-flex items-center gap-1 hover:text-dark-primary transition-colors">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">arrow_back</span>
+            <span>Volver al inicio</span>
+          </a>
+          <a href="pago.html" class="inline-flex items-center gap-1 text-dark-primary hover:underline">
+            <span>Inscribirme en el curso</span>
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="campus-app" hidden class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- CONTENIDO PRINCIPAL: BARRA LATERAL COMPLETA (LOGO + MENÚ + PERFIL) + ÁREA DEL CAMPUS -->
+    <div class="flex-1 flex flex-col lg:flex-row">
+
+      <!-- 1. BARRA LATERAL INMOVIBLE DE ALTURA COMPLETA -->
+      <aside aria-label="Menú lateral del campus" class="w-full lg:w-80 xl:w-[340px] shrink-0 border-b lg:border-b-0 lg:border-r border-dark-outline-variant bg-dark-surface-container-lowest lg:sticky lg:top-0 lg:h-screen flex flex-col justify-between">
+        <!-- Marca fija arriba en la barra lateral -->
+        <div class="shrink-0 px-4 py-4 border-b border-dark-outline-variant bg-dark-surface-container-lowest">
+          <a href="index.html" class="flex items-center gap-3 hover:opacity-90 transition-opacity">
+            <img src="assets/logo-ciudadela.png" alt="Logo La Ciudadela Interior" class="w-10 h-10 rounded object-cover border border-dark-primary shrink-0">
+            <div class="min-w-0">
+              <p class="font-headline text-title-md text-dark-on-surface leading-tight truncate">La Ciudadela Interior</p>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-dark-primary">Campus · Estoicismo</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="flex-1 overflow-y-auto p-4 flex flex-col gap-2.5">
+
+          <!-- SECCIÓN DESPLEGABLE 1: CLASES Y TEMPORADAS -->
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+            <button type="button" id="side-nav-video" onclick="toggleSideSection(&#39;clases&#39;, &#39;video&#39;)" aria-expanded="true" class="w-full px-3.5 py-3 flex items-center justify-between gap-2 bg-dark-surface-container-high border-b border-dark-outline-variant text-dark-primary font-label text-label-sm cursor-pointer">
+              <span class="inline-flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+                <span>Clases y Temporadas</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="font-mono text-xs">6/15</span>
+                <span id="side-chev-clases" class="material-symbols-outlined text-[18px] transition-transform duration-state-change rotate-180" aria-hidden="true">expand_more</span>
+              </span>
+            </button>
+
+            <div id="side-body-clases" class="p-3 flex flex-col gap-2.5">
+              <!-- TEMPORADA 1 (COLAPSABLE) -->
+              <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant overflow-hidden">
+                <button type="button" onclick="toggleSeasonCard(&#39;temp1&#39;)" class="w-full px-3 py-2.5 flex items-center justify-between gap-2 text-left cursor-pointer">
+                  <span class="inline-flex items-center gap-2 min-w-0">
+                    <span class="material-symbols-outlined text-dark-secondary text-[18px]" aria-hidden="true">verified</span>
+                    <span class="font-title text-sm text-dark-on-surface truncate">Temp. 1: Cimientos</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1 shrink-0">
+                    <span class="px-2 py-0.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-mono text-[11px]">100%</span>
+                    <span id="season-chev-temp1" class="material-symbols-outlined text-[16px] text-dark-on-surface-variant" aria-hidden="true">expand_more</span>
+                  </span>
+                </button>
+                <div id="season-body-temp1" hidden class="px-3 pb-3 pt-1 border-t border-dark-outline-variant/60 flex flex-col gap-1.5 text-body-sm">
+                  <div class="flex items-center gap-2 text-dark-secondary"><span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span><span>V1: El naufragio de Zenón</span></div>
+                  <div class="flex items-center gap-2 text-dark-secondary"><span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span><span>V2: Los maestros romanos</span></div>
+                  <div class="flex items-center gap-2 text-dark-secondary"><span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span><span>V3: Eudaimonía y Ataraxia</span></div>
+                  <div class="flex items-center gap-2 text-dark-secondary"><span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span><span>V4: Dicotomía del Control</span></div>
+                  <div class="flex items-center gap-2 text-dark-secondary"><span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span><span>V5: Phantasiai y juicios</span></div>
+                  <div class="flex items-center gap-2 text-dark-secondary"><span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span><span>V6: Prosoche y atención</span></div>
+                  <div class="mt-1 p-2 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-xs flex items-center justify-between">
+                    <span>Quizzes 1.1, 1.2 y Final</span>
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">key</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- TEMPORADA 2 (EN CURSO - ABIERTA POR DEFECTO) -->
+              <div class="rounded bg-dark-surface-container-low border border-dark-primary overflow-hidden">
+                <button type="button" onclick="toggleSeasonCard(&#39;temp2&#39;)" class="w-full px-3 py-2.5 flex items-center justify-between gap-2 text-left cursor-pointer">
+                  <span class="inline-flex items-center gap-2 min-w-0">
+                    <span class="material-symbols-outlined text-dark-primary text-[18px]" aria-hidden="true">play_circle</span>
+                    <span class="font-title text-sm text-dark-on-surface truncate">Temp. 2: Las 4 Virtudes</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1 shrink-0">
+                    <span class="px-2 py-0.5 rounded-full bg-dark-surface-container-high border border-dark-primary text-dark-primary font-mono text-[11px] whitespace-nowrap">En curso</span>
+                    <span id="season-chev-temp2" class="material-symbols-outlined text-[16px] text-dark-primary rotate-180" aria-hidden="true">expand_more</span>
+                  </span>
+                </button>
+                <div id="season-body-temp2" class="px-3 pb-3 pt-2 border-t border-dark-outline-variant/60 flex flex-col gap-1.5 text-body-sm">
+                  <button type="button" onclick="switchCampusMode(&#39;video&#39;)" class="p-2 rounded bg-dark-surface-container-high border border-dark-primary flex items-center gap-2 text-left text-dark-on-surface cursor-pointer">
+                    <span class="material-symbols-outlined text-dark-primary text-[16px]" aria-hidden="true">play_arrow</span>
+                    <span class="font-label text-xs">V7: Sabiduría práctica (Phrónesis)</span>
+                  </button>
+                  <div class="px-2 py-1 flex items-center gap-2 text-dark-on-surface-variant opacity-70 text-xs">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span>
+                    <span>V8: Coraje e incomodidad</span>
+                  </div>
+                  <div class="px-2 py-1 flex items-center gap-2 text-dark-on-surface-variant opacity-70 text-xs">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span>
+                    <span>V9: Templanza y autocontrol</span>
+                  </div>
+                  <button type="button" onclick="switchCampusMode(&#39;quiz&#39;)" class="mt-1 p-2 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary flex items-center justify-between text-left cursor-pointer">
+                    <span class="font-label text-xs text-dark-primary">Quiz Sección 2.1 (4 preg.)</span>
+                    <span class="material-symbols-outlined text-dark-primary text-[15px]" aria-hidden="true">quiz</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- TEMPORADA 3 (BLOQUEADA) -->
+              <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant overflow-hidden opacity-75">
+                <button type="button" onclick="toggleSeasonCard(&#39;temp3&#39;)" class="w-full px-3 py-2.5 flex items-center justify-between gap-2 text-left cursor-pointer">
+                  <span class="inline-flex items-center gap-2 min-w-0">
+                    <span class="material-symbols-outlined text-dark-on-surface-variant text-[18px]" aria-hidden="true">lock</span>
+                    <span class="font-title text-sm text-dark-on-surface truncate">Temp. 3: Ciudadela Interior</span>
+                  </span>
+                  <span id="season-chev-temp3" class="material-symbols-outlined text-[16px] text-dark-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="season-body-temp3" hidden class="px-3 pb-3 pt-1 border-t border-dark-outline-variant/60 text-xs text-dark-on-surface-variant">
+                  Videos 13–15 · Quiz 3.1 · Evaluación Final + Certificado
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SECCIÓN DESPLEGABLE 2: EJERCICIOS INTERACTIVOS -->
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+            <button type="button" id="side-nav-practica" onclick="toggleSideSection(&#39;practica&#39;, &#39;practica&#39;)" aria-expanded="false" class="w-full px-3.5 py-3 flex items-center justify-between gap-2 bg-dark-surface-container text-dark-on-surface hover:text-dark-primary font-label text-label-sm cursor-pointer">
+              <span class="inline-flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-dark-primary" aria-hidden="true">psychology</span>
+                <span>Ejercicios Interactivos</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="font-mono text-xs text-dark-primary">6</span>
+                <span id="side-chev-practica" class="material-symbols-outlined text-[18px] transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </span>
+            </button>
+            <div id="side-body-practica" hidden class="p-2 border-t border-dark-outline-variant flex flex-col gap-1">
+              <button type="button" onclick="switchCampusMode(&#39;practica&#39;); selectExerciseTab(0);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">gps_fixed</span>
+                <span>1. Arquero de Cicerón</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;practica&#39;); selectExerciseTab(1);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">balance</span>
+                <span>2. Clasificador de Control</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;practica&#39;); selectExerciseTab(2);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">compress</span>
+                <span>3. Simplificación</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;practica&#39;); selectExerciseTab(3);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">auto_stories</span>
+                <span>4. Cuaderno Kephalaia</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;practica&#39;); selectExerciseTab(4);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">visibility</span>
+                <span>5. Phantasia Kataléptiké</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;practica&#39;); selectExerciseTab(5);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">record_voice_over</span>
+                <span>6. Hablar como Estoico</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- SECCIÓN DESPLEGABLE 3: FRASES PARA ANALIZAR -->
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+            <button type="button" id="side-nav-frases" onclick="toggleSideSection(&#39;frases&#39;, &#39;frases&#39;)" aria-expanded="false" class="w-full px-3.5 py-3 flex items-center justify-between gap-2 bg-dark-surface-container text-dark-on-surface hover:text-dark-primary font-label text-label-sm cursor-pointer">
+              <span class="inline-flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-dark-secondary" aria-hidden="true">format_quote</span>
+                <span>Frases para Analizar</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="font-mono text-xs text-dark-secondary">8</span>
+                <span id="side-chev-frases" class="material-symbols-outlined text-[18px] transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </span>
+            </button>
+            <div id="side-body-frases" hidden class="p-2 border-t border-dark-outline-variant flex flex-col gap-1">
+              <button type="button" onclick="switchCampusMode(&#39;frases&#39;); filterQuotes(&#39;all&#39;);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">all_inclusive</span>
+                <span>Todas las máximas (8)</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;frases&#39;); filterQuotes(&#39;zenon&#39;);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">account_balance</span>
+                <span>Zenón de Citio</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;frases&#39;); filterQuotes(&#39;seneca&#39;);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">history_edu</span>
+                <span>Séneca</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;frases&#39;); filterQuotes(&#39;epicteto&#39;);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">psychology_alt</span>
+                <span>Epicteto</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;frases&#39;); filterQuotes(&#39;marco&#39;);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">military_tech</span>
+                <span>Marco Aurelio</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- SECCIÓN DESPLEGABLE 4: LIBROS DESBLOQUEABLES -->
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+            <button type="button" id="side-nav-libros" onclick="toggleSideSection(&#39;libros&#39;, &#39;libros&#39;)" aria-expanded="false" class="w-full px-3.5 py-3 flex items-center justify-between gap-2 bg-dark-surface-container text-dark-on-surface hover:text-dark-primary font-label text-label-sm cursor-pointer">
+              <span class="inline-flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-dark-secondary" aria-hidden="true">menu_book</span>
+                <span>Libros Desbloqueables</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="font-mono text-xs text-dark-secondary">2/4</span>
+                <span id="side-chev-libros" class="material-symbols-outlined text-[18px] transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </span>
+            </button>
+            <div id="side-body-libros" hidden class="p-2 border-t border-dark-outline-variant flex flex-col gap-1">
+              <button type="button" onclick="switchCampusMode(&#39;libros&#39;); openBookReader(0);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">lock_open</span>
+                <span>Enchiridion (Epicteto)</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;libros&#39;); openBookReader(1);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">lock_open</span>
+                <span>Cartas a Lucilio (Séneca)</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;libros&#39;);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface-variant opacity-75 cursor-pointer">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>
+                <span>Meditaciones (Temp. 2)</span>
+              </button>
+              <button type="button" onclick="switchCampusMode(&#39;libros&#39;);" class="w-full px-2.5 py-2 rounded hover:bg-dark-surface-container-high flex items-center gap-2 text-left text-xs text-dark-on-surface-variant opacity-75 cursor-pointer">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>
+                <span>Cuaderno Askêsis (Temp. 3)</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PANEL DE USUARIO FIJO EN LA PARTE INFERIOR DE LA BARRA LATERAL -->
+        <div class="shrink-0 border-t border-dark-outline-variant bg-dark-surface-container-low p-3.5 flex flex-col gap-2.5">
+          <div id="sync-status-badge" class="px-2.5 py-1 rounded bg-dark-surface-container border border-dark-outline-variant flex items-center justify-between gap-2 font-mono text-[11px] text-dark-on-surface-variant">
+            <span class="inline-flex items-center gap-1.5 min-w-0">
+              <span id="sync-status-dot" class="w-2 h-2 rounded-full bg-dark-primary shrink-0"></span>
+              <span id="sync-status-text" class="truncate">Modo Demo · Local</span>
+            </span>
+          </div>
+
+          <button
+            type="button"
+            id="open-profile-modal-btn"
+            class="w-full p-2 rounded-lg hover:bg-dark-surface-container flex items-center gap-3 text-left transition-colors cursor-pointer"
+            title="Configurar perfil y foto"
+          >
+            <div class="relative w-10 h-10 rounded-full overflow-hidden border border-dark-primary/60 bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center shrink-0">
+              <img id="sidebar-avatar-img" src="" alt="Foto de perfil" hidden class="w-full h-full object-cover">
+              <span id="sidebar-avatar-initials" class="font-label text-label-sm">MR</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p id="sidebar-user-name" class="font-label text-label-sm text-dark-on-surface truncate">Marcelo Robles</p>
+              <p id="sidebar-user-email" class="font-body text-xs text-dark-on-surface-variant truncate">marcelo@ciudadela.pe</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant shrink-0" aria-hidden="true">settings</span>
+          </button>
+
+          <div class="grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              id="sidebar-edit-profile-btn"
+              class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-xs transition-colors cursor-pointer"
+            >
+              <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">manage_accounts</span>
+              <span>Mi perfil</span>
+            </button>
+
+            <button
+              type="button"
+              id="sidebar-logout-btn"
+              class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-dark-error text-dark-on-surface-variant hover:text-dark-error font-label text-xs transition-colors cursor-pointer"
+            >
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">logout</span>
+              <span>Salir</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- COLUMNA DERECHA: DASHBOARD DE PROGRESO + ÁREA DE ESTUDIO -->
+      <div class="flex-1 min-w-0 flex flex-col">
+
+        <!-- 2. DASHBOARD DE PROGRESO SUPERIOR -->
+        <section aria-label="Resumen de progreso del alumno" class="border-b border-dark-outline-variant bg-dark-surface-container-low">
+          <div class="max-w-[1120px] mx-auto px-gutter-lg py-6 flex flex-col gap-5">
+            <!-- Barra de progreso global -->
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-4">
+                <span class="font-title text-title-md text-dark-on-surface">Tu progreso en el curso</span>
+                <span class="font-mono text-mono-md text-dark-secondary tabular-nums">40% completado</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-dark-surface-container-highest overflow-hidden">
+                <div class="h-full w-2/5 rounded-full bg-dark-secondary"></div>
+              </div>
+            </div>
+
+            <!-- Métricas + Hero de acción rápida -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+              <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-4 flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Videos realizados</span>
+                  <span class="font-headline text-headline-md text-dark-on-surface tabular-nums">6 de 15</span>
+                  <span class="font-body text-body-sm text-dark-secondary">Temporada 1 lista</span>
+                </article>
+
+                <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-4 flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Cuánto te falta</span>
+                  <span class="font-headline text-headline-md text-dark-on-surface tabular-nums">9 videos</span>
+                  <span class="font-body text-body-sm text-dark-on-surface-variant">y 5 quizzes (~2h 15m)</span>
+                </article>
+
+                <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-4 flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Quizzes aprobados</span>
+                  <span class="font-headline text-headline-md text-dark-on-surface tabular-nums">3 de 8</span>
+                  <span class="font-body text-body-sm text-dark-secondary">Promedio 85%</span>
+                </article>
+
+                <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-4 flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Temporada actual</span>
+                  <span class="font-headline text-headline-md text-dark-primary tabular-nums">Temp. 2</span>
+                  <span class="font-body text-body-sm text-dark-on-surface-variant">Las 4 Virtudes</span>
+                </article>
+              </div>
+
+              <!-- Tarjeta Hero: Continuar donde te quedaste -->
+              <div class="lg:col-span-5 rounded-md bg-dark-surface-container border border-dark-primary p-4 flex items-center gap-4">
+                <img src="assets/campus/image_1.png" alt="Miniatura del Video 7: Sabiduría práctica" class="w-28 h-20 rounded object-cover shrink-0 border border-dark-outline-variant">
+                <div class="flex flex-col gap-1.5 min-w-0 flex-1">
+                  <span class="font-label text-label-sm text-dark-primary">Continuar donde te quedaste</span>
+                  <span class="font-title text-title-md text-dark-on-surface truncate">Video 7: Sabiduría práctica (Phrónesis)</span>
+                  <button type="button" onclick="switchCampusMode(&#39;video&#39;)" class="self-start inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-sm hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">play_arrow</span>
+                    <span>Reanudar clase</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. ÁREA DE REPRODUCCIÓN DE CLASE + INTERFAZ DE QUIZ -->
+        <main class="max-w-[1120px] mx-auto w-full px-gutter-lg py-6 flex flex-col gap-5">
+
+        <!-- VISTA A: REPRODUCTOR DE CLASE -->
+        <section id="campus-video-view" class="flex flex-col gap-5">
+          <div class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant">
+            <div class="relative aspect-video bg-dark-surface-container-lowest">
+              <img src="assets/campus/image_1.png" alt="Clase en video: Sabiduría práctica Phrónesis" class="w-full h-full object-cover opacity-85">
+              <div class="absolute inset-0 bg-dark-surface/40 flex items-center justify-center">
+                <button type="button" aria-label="Reproducir clase" class="w-16 h-16 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center hover:bg-dark-primary-container transition-colors duration-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-[32px]" aria-hidden="true">play_arrow</span>
+                </button>
+              </div>
+              <div class="absolute bottom-0 inset-x-0 p-4 bg-dark-surface/90 border-t border-dark-outline-variant flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3 flex-1">
+                  <span class="font-mono text-mono-md text-dark-on-surface tabular-nums">04:12</span>
+                  <div class="flex-1 h-1.5 rounded-full bg-dark-surface-container-highest overflow-hidden">
+                    <div class="w-1/3 h-full bg-dark-primary"></div>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-on-surface-variant tabular-nums">11:30</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-dark-primary">Temporada 2 · Sección 2.1 · Video 7 de 15</span>
+                <h1 class="font-headline text-headline-md text-dark-on-surface">Sabiduría práctica (Phrónesis) para tomar mejores decisiones</h1>
+              </div>
+
+              <!-- COMPONENT: button-with-icon -->
+              <button type="button" id="btn-complete-video" onclick="markVideoCompleted()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-dark-secondary text-dark-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change shrink-0 cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-lg">Marcar video como completado</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-4">
+            <div role="tablist" aria-label="Material de la clase" class="flex items-center gap-2 border-b border-dark-outline-variant">
+              <button role="tab" id="tab-resumen" aria-selected="true" onclick="selectLessonTab(&#39;resumen&#39;)" class="px-4 py-3 border-b-2 border-dark-primary text-dark-primary font-label text-label-lg cursor-pointer">Resumen y Citas Clave</button>
+              <button role="tab" id="tab-ejercicio" aria-selected="false" onclick="selectLessonTab(&#39;ejercicio&#39;)" class="px-4 py-3 border-b-2 border-transparent text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg cursor-pointer">Ejercicio Práctico del Día</button>
+              <button role="tab" id="tab-notas" aria-selected="false" onclick="selectLessonTab(&#39;notas&#39;)" class="px-4 py-3 border-b-2 border-transparent text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg cursor-pointer">Mis Notas</button>
+            </div>
+
+            <div id="panel-resumen" role="tabpanel" class="p-6 rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-4">
+              <p class="font-body text-body-md text-dark-on-surface-variant">
+                La <em>Phrónesis</em> o sabiduría práctica no es erudición teórica, sino la habilidad de evaluar cada situación concreta bajo el criterio de lo que depende de nosotros y lo que exige la virtud.
+              </p>
+              <blockquote class="p-4 rounded bg-dark-surface-container-low border-l-2 border-dark-primary font-headline text-headline-sm text-dark-on-surface italic">
+                &#34;Ningún viento es favorable para el que no sabe a qué puerto se dirige.&#34; — Séneca, Cartas a Lucilio LXXI
+              </blockquote>
+            </div>
+
+            <div id="panel-ejercicio" role="tabpanel" hidden class="p-6 rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-3">
+              <h2 class="font-title text-title-lg text-dark-on-surface">Pausa de 10 segundos antes de responder</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">
+                Hoy, ante cualquier contratiempo laboral o personal, haz una pausa consciente antes de emitir un juicio. Pregúntate: &#34;¿Esto depende de mi carácter o es un indiferente externo?&#34;
+              </p>
+            </div>
+
+            <div id="panel-notas" role="tabpanel" hidden class="p-6 rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-3">
+              <label for="stoic-notes" class="font-title text-title-md text-dark-on-surface">Tu reflexión estoica de esta clase</label>
+              <textarea id="stoic-notes" rows="4" placeholder="Escribe aquí qué decisión difícil puedes abordar hoy con Phrónesis..." class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface placeholder-dark-on-surface-variant p-3 font-body text-body-md focus:border-dark-primary focus:ring-dark-primary"></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- VISTA B: EJERCICIOS DIDÁCTICOS INTERACTIVOS (4 MÓDULOS) -->
+        <section id="campus-practica-view" hidden class="flex flex-col gap-6">
+          <!-- Sub-navegación de los 4 módulos -->
+          <div class="p-4 rounded-lg bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-dark-primary">Laboratorio de Askêsis · Práctica Guiada</span>
+              <span class="font-mono text-mono-md text-dark-on-surface-variant">6 ejercicios dinámicos</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" id="ex-tab-0" onclick="selectExerciseTab(0)" class="px-3 py-1.5 rounded bg-dark-surface-container-high border border-dark-primary text-dark-primary font-label text-label-sm cursor-pointer">1. Arquero de Cicerón</button>
+              <button type="button" id="ex-tab-1" onclick="selectExerciseTab(1)" class="px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm cursor-pointer">2. Clasificador de Control</button>
+              <button type="button" id="ex-tab-2" onclick="selectExerciseTab(2)" class="px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm cursor-pointer">3. Simplificación</button>
+              <button type="button" id="ex-tab-3" onclick="selectExerciseTab(3)" class="px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm cursor-pointer">4. Cuaderno Kephalaia</button>
+              <button type="button" id="ex-tab-4" onclick="selectExerciseTab(4)" class="px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm cursor-pointer">5. Phantasia Kataléptiké</button>
+              <button type="button" id="ex-tab-5" onclick="selectExerciseTab(5)" class="px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm cursor-pointer">6. Hablar como Estoico</button>
+            </div>
+          </div>
+
+          <!-- EJERCICIO 1: SIMULADOR SVG ANIMADO DEL ARQUERO DE CICERÓN -->
+          <div id="ex-panel-0" class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-5">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-dark-primary">Temporada 1 · Dicotomía del Control</span>
+                <h2 class="font-headline text-headline-md text-dark-on-surface">Simulador Animado: La Analogía del Arquero de Cicerón</h2>
+                <p class="font-body text-body-sm text-dark-on-surface-variant">
+                  Controlas tu técnica, arco, tensión y puntería hasta soltar la cuerda; al cruzar la línea punteada, el viento y el movimiento del blanco pertenecen al destino.
+                </p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">Simulación en vivo</span>
+            </div>
+
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+              <!-- Escenario SVG Interactivo -->
+              <div class="xl:col-span-7 rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-4 flex flex-col gap-4">
+                <div class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant overflow-hidden">
+                  <svg id="archer-svg" viewBox="0 0 680 310" class="w-full h-auto block" role="img" aria-label="Simulación de la trayectoria de la flecha y el límite del control">
+                    <!-- Fondos de zona -->
+                    <rect x="0" y="0" width="210" height="310" fill="#14261E" opacity="0.65"></rect>
+                    <rect x="210" y="0" width="470" height="310" fill="#241C10" opacity="0.45"></rect>
+
+                    <!-- Suelo -->
+                    <line x1="20" y1="268" x2="660" y2="268" stroke="#4E4638" stroke-width="1.5"></line>
+
+                    <!-- Límite del control -->
+                    <line x1="210" y1="24" x2="210" y2="275" stroke="#95D4AF" stroke-width="2" stroke-dasharray="6 5"></line>
+                    <text x="105" y="24" text-anchor="middle" font-family="Commissioner, sans-serif" font-size="10.5" font-weight="600" fill="#95D4AF">ZONA DE TU CONTROL</text>
+                    <text x="445" y="24" text-anchor="middle" font-family="Commissioner, sans-serif" font-size="10.5" font-weight="600" fill="#EBC168">FUERA DE TU CONTROL (EL DESTINO)</text>
+                    <text x="218" y="294" font-family="Commissioner, sans-serif" font-size="10" font-weight="600" fill="#95D4AF">La flecha deja el arco aquí</text>
+
+                    <!-- Capa de viento -->
+                    <g id="wind-layer" opacity="0">
+                      <path d="M 330 74 Q 375 62 415 74" fill="none" stroke="#EBC168" stroke-width="1.8" stroke-linecap="round"></path>
+                      <path d="M 345 92 Q 395 82 435 92" fill="none" stroke="#EBC168" stroke-width="1.8" stroke-linecap="round"></path>
+                      <text id="wind-label" x="382" y="56" text-anchor="middle" font-family="Commissioner, sans-serif" font-size="10.5" font-weight="600" fill="#EBC168">Ráfaga de viento</text>
+                    </g>
+
+                    <!-- Arquero y arco -->
+                    <g id="archer-figure">
+                      <circle cx="72" cy="158" r="11" fill="#E0E2ED"></circle>
+                      <line x1="72" y1="169" x2="72" y2="225" stroke="#E0E2ED" stroke-width="4" stroke-linecap="round"></line>
+                      <line x1="72" y1="225" x2="58" y2="268" stroke="#E0E2ED" stroke-width="3.5" stroke-linecap="round"></line>
+                      <line x1="72" y1="225" x2="88" y2="268" stroke="#E0E2ED" stroke-width="3.5" stroke-linecap="round"></line>
+                      <line x1="72" y1="182" x2="108" y2="178" stroke="#E0E2ED" stroke-width="3" stroke-linecap="round"></line>
+                      <path id="bow-limb" d="M 106 132 Q 130 178 106 224" fill="none" stroke="#EBC168" stroke-width="3.5" stroke-linecap="round"></path>
+                      <line id="bow-string" x1="106" y1="132" x2="92" y2="178" stroke="#D1C5B2" stroke-width="1.5"></line>
+                      <line id="bow-string-low" x1="92" y1="178" x2="106" y2="224" stroke="#D1C5B2" stroke-width="1.5"></line>
+                    </g>
+
+                    <!-- Guía de puntería (solo dentro de tu control) -->
+                    <line id="aim-guide" x1="110" y1="178" x2="210" y2="160" stroke="#95D4AF" stroke-width="1.5" stroke-dasharray="3 3"></line>
+
+                    <!-- Blanco -->
+                    <g id="target-group" transform="translate(595, 178)">
+                      <line x1="0" y1="32" x2="0" y2="90" stroke="#4E4638" stroke-width="3"></line>
+                      <ellipse cx="0" cy="0" rx="14" ry="34" fill="#1C1F28" stroke="#E0E2ED" stroke-width="2"></ellipse>
+                      <ellipse cx="0" cy="0" rx="9" ry="22" fill="#272A32" stroke="#EBC168" stroke-width="1.5"></ellipse>
+                      <ellipse cx="0" cy="0" rx="4" ry="10" fill="#EBC168"></ellipse>
+                    </g>
+
+                    <!-- Trayectoria -->
+                    <path id="arrow-path" d fill="none" stroke="#EBC168" stroke-width="2" stroke-dasharray="4 4" opacity="0.75"></path>
+
+                    <!-- Flecha animada -->
+                    <g id="flying-arrow" transform="translate(106, 178) rotate(-12)">
+                      <line x1="-18" y1="0" x2="22" y2="0" stroke="#E0E2ED" stroke-width="2.5" stroke-linecap="round"></line>
+                      <polygon points="22,-3.5 30,0 22,3.5" fill="#EBC168"></polygon>
+                      <line x1="-18" y1="0" x2="-24" y2="-4" stroke="#95D4AF" stroke-width="1.8"></line>
+                      <line x1="-18" y1="0" x2="-24" y2="4" stroke="#95D4AF" stroke-width="1.8"></line>
+                    </g>
+                  </svg>
+                </div>
+
+                <!-- Métricas del simulador -->
+                <div class="grid grid-cols-3 gap-3">
+                  <div class="p-3 rounded bg-dark-surface-container border border-dark-outline-variant">
+                    <span class="font-label text-label-sm text-dark-on-surface-variant block">Tiros realizados</span>
+                    <span id="stat-shots" class="font-headline text-headline-sm text-dark-on-surface tabular-nums">0</span>
+                  </div>
+                  <div class="p-3 rounded bg-dark-surface-container border border-dark-outline-variant">
+                    <span class="font-label text-label-sm text-dark-on-surface-variant block">Aciertos al blanco</span>
+                    <span id="stat-hits" class="font-headline text-headline-sm text-dark-secondary tabular-nums">0</span>
+                  </div>
+                  <div class="p-3 rounded bg-dark-surface-container border border-dark-outline-variant">
+                    <span class="font-label text-label-sm text-dark-on-surface-variant block">Último viento / desvío</span>
+                    <span id="stat-wind" class="font-headline text-headline-sm text-dark-primary tabular-nums">—</span>
+                  </div>
+                </div>
+
+                <div id="archer-diagnostic" class="p-4 rounded bg-dark-secondary-container text-dark-on-secondary-container font-body text-body-sm" aria-live="polite">
+                  Ajusta tu práctica, arco, tensión y dirección a la derecha. Al presionar «Soltar la flecha», observa dónde termina tu control.
+                </div>
+              </div>
+
+              <!-- Panel de Controles -->
+              <div class="xl:col-span-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-5 flex flex-col gap-4">
+                <div>
+                  <h3 class="font-title text-title-md text-dark-on-surface">Lo que sí controlas</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant mt-1">Cada ajuste modifica tu ejecución dentro de la zona verde.</p>
+                </div>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-dark-on-surface">Qué arco utilizas</span>
+                  <select id="bow-type" onchange="updateArcherPreview()" class="rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface px-3 py-2 font-body text-body-sm">
+                    <option value="practica">Arco de entrenamiento (alcance moderado)</option>
+                    <option value="clasico" selected>Arco clásico equilibrado</option>
+                    <option value="precision">Arco de precisión (mayor estabilidad)</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-dark-on-surface flex justify-between">
+                    <span>Horas de práctica y técnica</span>
+                    <span id="val-practice" class="font-mono text-dark-primary tabular-nums">7 / 10</span>
+                  </span>
+                  <input id="archer-practice" type="range" min="1" max="10" value="7" oninput="updateArcherPreview()" class="accent-dark-primary cursor-pointer">
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-dark-on-surface flex justify-between">
+                    <span>Cuánto tensas la cuerda</span>
+                    <span id="val-tension" class="font-mono text-dark-primary tabular-nums">76%</span>
+                  </span>
+                  <input id="archer-tension" type="range" min="45" max="100" value="76" oninput="updateArcherPreview()" class="accent-dark-primary cursor-pointer">
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm text-dark-on-surface flex justify-between">
+                    <span>Dirección de tu flecha</span>
+                    <span id="val-angle" class="font-mono text-dark-primary tabular-nums">12°</span>
+                  </span>
+                  <input id="archer-angle" type="range" min="-5" max="32" value="12" oninput="updateArcherPreview()" class="accent-dark-primary cursor-pointer">
+                </label>
+
+                <label class="flex items-center gap-2.5 text-body-sm text-dark-on-surface cursor-pointer">
+                  <input id="allow-fate" type="checkbox" checked class="rounded border-dark-outline-variant bg-dark-surface-container text-dark-primary focus:ring-dark-primary">
+                  <span>Incluir ráfagas de viento y movimiento del blanco</span>
+                </label>
+
+                <div class="flex flex-wrap gap-3 pt-1">
+                  <button type="button" id="btn-shoot" onclick="shootArrow()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+                    <span>Soltar la flecha</span>
+                  </button>
+                  <button type="button" onclick="resetArcher()" class="px-4 py-2.5 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface font-label text-label-lg hover:border-dark-primary cursor-pointer">
+                    Reiniciar
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EJERCICIO 2: CLASIFICADOR INTERACTIVO -->
+          <div id="ex-panel-1" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-5">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-dark-primary">Temporada 1 · Discernimiento</span>
+                <h2 class="font-headline text-headline-md text-dark-on-surface">¿Depende de ti o está fuera de tu control?</h2>
+                <p class="font-body text-body-sm text-dark-on-surface-variant">Clasifica cada situación cotidiana para enfocar tu energía solo en lo que está en tu arco.</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <span id="classifier-score" class="font-mono text-mono-md text-dark-secondary px-3 py-1 rounded bg-dark-surface-container-low border border-dark-outline-variant tabular-nums">0 / 5 aciertos</span>
+                <button type="button" onclick="resetClassifier()" class="px-3 py-1 rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm cursor-pointer">Reiniciar</button>
+              </div>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-dark-surface-container-highest overflow-hidden">
+              <div id="classifier-bar" class="w-0 h-full bg-dark-secondary transition-all duration-state-change"></div>
+            </div>
+
+            <div id="classifier-container" class="flex flex-col gap-3"></div>
+          </div>
+
+          <!-- EJERCICIO 3: TARJETAS DE SIMPLIFICACIÓN DE MARCO AURELIO -->
+          <div id="ex-panel-2" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-5">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-dark-primary">Temporada 2 · Meditaciones</span>
+                <h2 class="font-headline text-headline-md text-dark-on-surface">Tarjetas de Simplificación de Marco Aurelio</h2>
+                <p class="font-body text-body-sm text-dark-on-surface-variant">Desactiva reacciones exageradas cambiando la dramatización mental por la descripción objetiva del hecho.</p>
+              </div>
+              <button type="button" id="btn-toggle-all-lens" onclick="toggleAllSimplifications()" class="px-3.5 py-1.5 rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-primary hover:border-dark-primary font-label text-label-sm cursor-pointer">Simplificar todas</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="simplification-grid"></div>
+          </div>
+
+          <!-- EJERCICIO 4: CUADERNO INTERACTIVO DE KEPHALAIA -->
+          <div id="ex-panel-3" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-5">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-dark-primary">Temporada 3 · Askêsis Diaria</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Cuaderno Interactivo de Kephalaia</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Condensa principios en frases breves para recordar en momentos difíciles y registra cuántas veces las practicas.</p>
+            </div>
+
+            <form onsubmit="addKephalaiaEntry(event)" class="p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col sm:flex-row gap-3">
+              <input id="keph-new-text" type="text" placeholder="Escribe tu dogma breve (ej. No hay virtud en lo que no se siente)..." class="flex-1 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder-dark-on-surface-variant px-3 py-2 font-body text-body-sm">
+              <select id="keph-new-virtue" aria-label="Virtud asociada" class="rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface px-3 py-2 font-label text-label-sm">
+                <option value="Coraje (Andreía)">Coraje (Andreía)</option>
+                <option value="Templanza (Sophrosýne)">Templanza (Sophrosýne)</option>
+                <option value="Sabiduría (Phrónesis)">Sabiduría (Phrónesis)</option>
+                <option value="Justicia (Dikaiosýne)">Justicia (Dikaiosýne)</option>
+              </select>
+              <button type="submit" class="px-4 py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-sm hover:bg-dark-primary-container cursor-pointer shrink-0">Agregar frase</button>
+            </form>
+
+            <div id="kephalaia-deck" class="flex flex-col gap-3"></div>
+          </div>
+
+          <!-- EJERCICIO 5: PHANTASIA KATALÉPTIKÉ Y LAS 3 DISCIPLINAS -->
+          <div id="ex-panel-4" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-5">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-dark-primary">Temporada 2 · Filtro del Sabio</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Phantasia Kataléptiké: Las Tres Disciplinas ante la Impresión</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">
+                Antes de que una impresión externa se convierta en ira o angustia, pásala por los tres filtros de Epicteto. Elige un escenario y recorre cada etapa.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Escenarios de impresión">
+              <button type="button" id="scen-btn-0" onclick="selectScenario(0)" class="px-4 py-2 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer">Una mala nota</button>
+              <button type="button" id="scen-btn-1" onclick="selectScenario(1)" class="px-4 py-2 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Alguien difícil o tóxico</button>
+              <button type="button" id="scen-btn-2" onclick="selectScenario(2)" class="px-4 py-2 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Una pérdida o golpe duro</button>
+              <button type="button" id="scen-btn-3" onclick="selectScenario(3)" class="px-4 py-2 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Crítica injusta en el trabajo</button>
+              <button type="button" id="scen-btn-4" onclick="selectScenario(4)" class="px-4 py-2 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Imprevisto o retraso</button>
+              <button type="button" id="scen-btn-5" onclick="selectScenario(5)" class="px-4 py-2 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Halago o éxito repentino</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <button type="button" id="disc-tile-0" onclick="selectDiscipline(0)" class="p-4 rounded-md bg-dark-surface-container-high border border-dark-primary text-left flex flex-col gap-1 cursor-pointer">
+                <span class="font-mono text-xs text-dark-primary">DISCIPLINA 01</span>
+                <span class="font-title text-title-md text-dark-on-surface">Del Deseo</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Alinear lo que quiero con lo que sí depende de mí.</span>
+              </button>
+              <button type="button" id="disc-tile-1" onclick="selectDiscipline(1)" class="p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-left flex flex-col gap-1 cursor-pointer">
+                <span class="font-mono text-xs text-dark-primary">DISCIPLINA 02</span>
+                <span class="font-title text-title-md text-dark-on-surface">De la Acción</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Actuar con justicia, calma y coherencia.</span>
+              </button>
+              <button type="button" id="disc-tile-2" onclick="selectDiscipline(2)" class="p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-left flex flex-col gap-1 cursor-pointer">
+                <span class="font-mono text-xs text-dark-primary">DISCIPLINA 03</span>
+                <span class="font-title text-title-md text-dark-on-surface">Del Asentimiento</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Aceptar únicamente los juicios objetivos y verdaderos.</span>
+              </button>
+            </div>
+
+            <div id="phantasia-detail" class="p-5 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-2" aria-live="polite"></div>
+          </div>
+
+          <!-- EJERCICIO 6: HABLAR COMO UN ESTOICO (3 NIVELES DE MENTES) -->
+          <div id="ex-panel-5" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-5">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-dark-primary">Temporada 3 · Carácter y Lenguaje</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Hablar como un Estoico: Tres Niveles de Conversación</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">
+                Selecciona cada nivel para observar cómo cambia el foco de la mente ante una misma situación cotidiana.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+              <button type="button" id="mind-btn-0" onclick="selectMindTier(0)" class="p-4 rounded-md bg-dark-surface-container-high border border-dark-primary text-left flex flex-col gap-1 cursor-pointer">
+                <span class="font-label text-label-sm text-dark-primary">Nivel 1</span>
+                <span class="font-title text-title-md text-dark-on-surface">Mentes ordinarias</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Hablan sobre personas</span>
+              </button>
+              <button type="button" id="mind-btn-1" onclick="selectMindTier(1)" class="p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-left flex flex-col gap-1 cursor-pointer">
+                <span class="font-label text-label-sm text-dark-primary">Nivel 2</span>
+                <span class="font-title text-title-md text-dark-on-surface">Mentes evolucionadas</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Hablan sobre eventos</span>
+              </button>
+              <button type="button" id="mind-btn-2" onclick="selectMindTier(2)" class="p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-left flex flex-col gap-1 cursor-pointer">
+                <span class="font-label text-label-sm text-dark-primary">Nivel 3</span>
+                <span class="font-title text-title-md text-dark-on-surface">Grandes mentes</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Hablan sobre ideas</span>
+              </button>
+            </div>
+
+            <div id="mind-detail" class="p-5 rounded-md bg-dark-secondary-container text-dark-on-secondary-container flex flex-col gap-2" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- VISTA C: ESTADO DE QUIZ ACTIVO (4 PREGUNTAS) -->
+        <section id="campus-quiz-view" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-4">
+              <span class="font-label text-label-sm text-dark-primary">Quiz de Temporada · Repaso Integrador</span>
+              <span id="quiz-progress-label" class="font-mono text-mono-md text-dark-on-surface-variant tabular-nums">Pregunta 1 de 4</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-dark-surface-container-highest overflow-hidden">
+              <div id="quiz-progress-bar" class="w-1/4 h-full bg-dark-primary transition-all duration-state-change"></div>
+            </div>
+          </div>
+
+          <h2 id="quiz-question-text" class="font-headline text-headline-md text-dark-on-surface"></h2>
+
+          <div id="quiz-options-list" class="flex flex-col gap-3"></div>
+
+          <!-- Feedback explicativo inmediato -->
+          <div id="quiz-feedback" hidden class="p-4 rounded-md bg-dark-secondary-container text-dark-on-secondary-container flex items-start gap-3">
+            <span class="material-symbols-outlined text-[22px] mt-0.5" aria-hidden="true">check_circle</span>
+            <div class="flex flex-col gap-1">
+              <span id="quiz-feedback-title" class="font-title text-title-md">¡Correcto!</span>
+              <p id="quiz-feedback-body" class="font-body text-body-sm"></p>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-dark-outline-variant flex flex-wrap items-center justify-between gap-4">
+            <button type="button" onclick="resetQuiz()" class="px-5 py-2.5 rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container-high cursor-pointer">
+              Reiniciar quiz
+            </button>
+            <button type="button" id="quiz-next-btn" onclick="nextQuizQuestion()" class="inline-flex items-center gap-2 px-6 py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container cursor-pointer">
+              <span>Siguiente pregunta</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- VISTA D: FRASES ESTOICAS PARA ANALIZAR -->
+        <section id="campus-frases-view" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm text-dark-primary">Archivo Filosófico · Análisis Guiado</span>
+            <h2 class="font-headline text-headline-md text-dark-on-surface">Frases Estoicas para Analizar y Aplicar</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Filtra por maestro, lee el contexto filosófico de cada máxima y anota tu propio análisis práctico.
+            </p>
+          </div>
+
+          <!-- Filtros por filósofo -->
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar frases por filósofo">
+            <button type="button" onclick="filterQuotes(&#39;all&#39;, this)" class="quote-filter-btn px-3.5 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer">Todas (8)</button>
+            <button type="button" onclick="filterQuotes(&#39;zenon&#39;, this)" class="quote-filter-btn px-3.5 py-1.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Zenón</button>
+            <button type="button" onclick="filterQuotes(&#39;seneca&#39;, this)" class="quote-filter-btn px-3.5 py-1.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Séneca</button>
+            <button type="button" onclick="filterQuotes(&#39;epicteto&#39;, this)" class="quote-filter-btn px-3.5 py-1.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Epicteto</button>
+            <button type="button" onclick="filterQuotes(&#39;marco&#39;, this)" class="quote-filter-btn px-3.5 py-1.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer">Marco Aurelio</button>
+          </div>
+
+          <div id="quotes-analysis-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+
+        <!-- VISTA E: BIBLIOTECA DE LIBROS DESBLOQUEABLES -->
+        <section id="campus-libros-view" hidden class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-6 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-dark-outline-variant pb-4">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-dark-primary">Biblioteca Progresiva del Campus</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Libros y Guías Comentadas</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">
+                Cada temporada aprobada desbloquea un nuevo texto clásico comentado para leer y analizar dentro del campus.
+              </p>
+            </div>
+            <span class="px-3.5 py-1.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-mono text-xs tabular-nums">2 de 4 desbloqueados</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Libro 1 (Desbloqueado) -->
+            <article class="rounded-md bg-dark-surface-container-low border border-dark-secondary p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-xs text-dark-secondary">DESBLOQUEADO · TEMP. 1</span>
+                <span class="material-symbols-outlined text-dark-secondary text-[20px]" aria-hidden="true">lock_open</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-dark-on-surface">Enchiridion (Manual de Vida)</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Epicteto · Edición comentada con 53 capítulos prácticos sobre control mental y deber.</p>
+              <button type="button" onclick="openBookReader(0)" class="mt-auto self-start inline-flex items-center gap-2 px-4 py-2 rounded bg-dark-secondary text-dark-on-secondary font-label text-label-sm cursor-pointer">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">menu_book</span>
+                <span>Leer y analizar guía</span>
+              </button>
+            </article>
+
+            <!-- Libro 2 (Desbloqueado) -->
+            <article class="rounded-md bg-dark-surface-container-low border border-dark-secondary p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-xs text-dark-secondary">DESBLOQUEADO · TEMP. 1</span>
+                <span class="material-symbols-outlined text-dark-secondary text-[20px]" aria-hidden="true">lock_open</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-dark-on-surface">Cartas a Lucilio (Selección Práctica)</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Séneca · 12 epístolas comentadas sobre el uso del tiempo, la serenidad y el miedo.</p>
+              <button type="button" onclick="openBookReader(1)" class="mt-auto self-start inline-flex items-center gap-2 px-4 py-2 rounded bg-dark-secondary text-dark-on-secondary font-label text-label-sm cursor-pointer">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">menu_book</span>
+                <span>Leer y analizar guía</span>
+              </button>
+            </article>
+
+            <!-- Libro 3 (Bloqueado) -->
+            <article class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-5 flex flex-col gap-3 opacity-75">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-xs text-dark-on-surface-variant">SE DESBLOQUEA EN TEMP. 2</span>
+                <span class="material-symbols-outlined text-dark-on-surface-variant text-[20px]" aria-hidden="true">lock</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-dark-on-surface">Meditaciones (Guía de Lectura)</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Marco Aurelio · Análisis de los libros IV, VI y VIII sobre Phrónesis y servicio común.</p>
+              <span class="mt-auto font-label text-label-sm text-dark-primary">Requiere aprobar Quiz Final Temp. 2</span>
+            </article>
+
+            <!-- Libro 4 (Bloqueado) -->
+            <article class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-5 flex flex-col gap-3 opacity-75">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-xs text-dark-on-surface-variant">SE DESBLOQUEA EN TEMP. 3</span>
+                <span class="material-symbols-outlined text-dark-on-surface-variant text-[20px]" aria-hidden="true">lock</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-dark-on-surface">Cuaderno Maestro de Askêsis</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">La Ciudadela Interior · Compendio completo de ejercicios diarios y examen nocturno.</p>
+              <span class="mt-auto font-label text-label-sm text-dark-on-surface-variant">Requiere completar Temporada 3</span>
+            </article>
+          </div>
+
+          <!-- Lector y analizador integrado del libro seleccionado -->
+          <div id="book-reader-panel" class="p-5 rounded-md bg-dark-surface-container-high border border-dark-primary flex flex-col gap-3" aria-live="polite"></div>
+        </section>
+
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleSideSection(sectionId, mode) {
+      var body = document.getElementById('side-body-' + sectionId);
+      var chev = document.getElementById('side-chev-' + sectionId);
+      if (body) {
+        var willOpen = body.hidden;
+        body.hidden = !willOpen;
+        if (chev) chev.classList.toggle('rotate-180', willOpen);
+      }
+      if (mode) switchCampusMode(mode);
+    }
+
+    function toggleSeasonCard(seasonId) {
+      var body = document.getElementById('season-body-' + seasonId);
+      var chev = document.getElementById('season-chev-' + seasonId);
+      if (body) {
+        var willOpen = body.hidden;
+        body.hidden = !willOpen;
+        if (chev) chev.classList.toggle('rotate-180', willOpen);
+      }
+    }
+
+    function switchCampusMode(mode) {
+      ['video', 'practica', 'frases', 'libros', 'quiz'].forEach(function (m) {
+        var view = document.getElementById('campus-' + m + '-view');
+        var btn = document.getElementById('mode-btn-' + m);
+        var sideBtn = document.getElementById('side-nav-' + m);
+        if (view) view.hidden = m !== mode;
+        if (btn) {
+          btn.className = m === mode
+            ? 'px-3.5 py-1.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer'
+            : 'px-3.5 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm hover:border-dark-primary cursor-pointer';
+        }
+        if (sideBtn) {
+          sideBtn.className = m === mode
+            ? 'w-full px-3.5 py-3 flex items-center justify-between gap-2 bg-dark-surface-container-high border-b border-dark-outline-variant text-dark-primary font-label text-label-sm cursor-pointer'
+            : 'w-full px-3.5 py-3 flex items-center justify-between gap-2 bg-dark-surface-container text-dark-on-surface hover:text-dark-primary font-label text-label-sm cursor-pointer';
+        }
+      });
+    }
+
+    /* Vista D: Frases Estoicas para Analizar */
+    var quoteArchive = [
+      { authorKey: 'zenon', author: 'Zenón de Citio', source: 'Diógenes Laercio VII.23', quote: '«Hice un viaje próspero cuando sufrí un naufragio.»', analysis: 'El obstáculo material (perder su fortuna en el mar) lo condujo al Pórtico Pintado y a la filosofía.' },
+      { authorKey: 'seneca', author: 'Séneca', source: 'Cartas a Lucilio LXXI', quote: '«Ningún viento es favorable para el que no sabe a qué puerto se dirige.»', analysis: 'Sin un propósito ético claro (virtud y eudaimonía), cualquier éxito externo carece de dirección.' },
+      { authorKey: 'seneca', author: 'Séneca', source: 'Sobre la brevedad de la vida', quote: '«No tenemos poco tiempo, sino que perdemos mucho.»', analysis: 'El tiempo es el recurso más valioso; la dispersión y las pasiones vacías son las que lo acortan.' },
+      { authorKey: 'epicteto', author: 'Epicteto', source: 'Enchiridion V', quote: '«No nos perturban las cosas, sino los juicios que hacemos sobre ellas.»', analysis: 'Base de la Phantasia Kataléptiké: entre el hecho y tu emoción siempre media tu interpretación.' },
+      { authorKey: 'epicteto', author: 'Epicteto', source: 'Enchiridion I', quote: '«Unas cosas dependen de nosotros y otras no dependen de nosotros.»', analysis: 'Regla cardinal de la Dicotomía del Control: enfoca toda tu energía en juicios, impulsos y acciones.' },
+      { authorKey: 'marco', author: 'Marco Aurelio', source: 'Meditaciones VI.6', quote: '«La mejor venganza es no volverte como quien te agredió.»', analysis: 'Responder al odio con odio te convierte en rehén de quien te ofendió; conservar tu carácter es la victoria.' },
+      { authorKey: 'marco', author: 'Marco Aurelio', source: 'Meditaciones IV.3', quote: '«Retírate dentro de ti mismo: en ningún lugar encuentra el ser humano un retiro más tranquilo que en su propia alma.»', analysis: 'La Ciudadela Interior es accesible en cualquier instante mediante la atención consciente (Prosoche).' },
+      { authorKey: 'marco', author: 'Marco Aurelio', source: 'Meditaciones V.20', quote: '«El impedimento a la acción hace avanzar la acción; lo que se interpone en el camino se convierte en el camino.»', analysis: 'Amor Fati aplicado: cada dificultad es materia prima para entrenar la paciencia, el coraje o la justicia.' }
+    ];
+
+    function renderQuotes(filterKey) {
+      var list = document.getElementById('quotes-analysis-list');
+      if (!list) return;
+      var items = filterKey === 'all' ? quoteArchive : quoteArchive.filter(function (q) { return q.authorKey === filterKey; });
+      list.innerHTML = items.map(function (q, idx) {
+        return '<article class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-4 flex flex-col gap-3">' +
+          '<div class="flex items-center justify-between gap-2">' +
+            '<span class="font-label text-label-sm text-dark-primary">' + q.author + '</span>' +
+            '<span class="font-mono text-xs text-dark-on-surface-variant">' + q.source + '</span>' +
+          '</div>' +
+          '<blockquote class="font-headline text-headline-sm italic text-dark-on-surface">' + q.quote + '</blockquote>' +
+          '<p class="font-body text-body-sm text-dark-on-surface-variant"><strong class="text-dark-secondary font-medium">Análisis:</strong> ' + q.analysis + '</p>' +
+          '<input type="text" placeholder="Anota cómo aplicarías esta frase hoy..." class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-3 py-2 font-body text-body-sm text-dark-on-surface">' +
+        '</article>';
+      }).join('');
+    }
+
+    function filterQuotes(authorKey, btn) {
+      document.querySelectorAll('.quote-filter-btn').forEach(function (b) {
+        b.className = 'quote-filter-btn px-3.5 py-1.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer';
+      });
+      if (btn) btn.className = 'quote-filter-btn px-3.5 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer';
+      renderQuotes(authorKey);
+    }
+
+    /* Vista E: Lector de Libros Desbloqueados */
+    var unlockedBooks = [
+      {
+        title: 'Enchiridion (Manual de Vida) — Epicteto',
+        tag: 'Capítulos clave comentados · Lectura en campus',
+        excerpt: 'Capítulo I: «De las cosas que existen, unas dependen de nosotros (opinión, impulso, deseo, aversión) y otras no (cuerpo, bienes, reputación, cargos). Si recuerdas esto, nadie te forzará ni te perturbará jamás.»',
+        prompt: 'Pregunta de análisis: ¿Qué preocupación de esta semana pertenece a la segunda categoría y estás intentando controlar a la fuerza?'
+      },
+      {
+        title: 'Cartas a Lucilio (Carta I y LXXI) — Séneca',
+        tag: 'Epístolas seleccionadas · Lectura en campus',
+        excerpt: 'Carta I: «Reivindica tu derecho sobre ti mismo, y el tiempo que hasta ahora se te arrebataba, recógelo y guárdalo. Persuádete de que todo es ajeno excepto el tiempo.»',
+        prompt: 'Pregunta de análisis: ¿En qué actividad automática estás entregando tu tiempo sin haber dado tu asentimiento consciente?'
+      }
+    ];
+
+    function openBookReader(idx) {
+      var panel = document.getElementById('book-reader-panel');
+      var b = unlockedBooks[idx];
+      if (!panel || !b) return;
+      panel.innerHTML =
+        '<div class="flex flex-wrap items-center justify-between gap-2">' +
+          '<span class="font-label text-label-sm text-dark-primary">' + b.tag + '</span>' +
+          '<span class="font-mono text-xs text-dark-secondary">Disponible para lectura y análisis</span>' +
+        '</div>' +
+        '<h3 class="font-headline text-headline-sm text-dark-on-surface">' + b.title + '</h3>' +
+        '<p class="font-body text-body-md text-dark-on-surface-variant italic border-l-2 border-dark-primary pl-3">' + b.excerpt + '</p>' +
+        '<p class="font-body text-body-sm text-dark-secondary">' + b.prompt + '</p>';
+    }
+
+    renderQuotes('all');
+    openBookReader(0);
+
+    function selectExerciseTab(idx) {
+      for (var i = 0; i < 6; i++) {
+        var tab = document.getElementById('ex-tab-' + i);
+        var panel = document.getElementById('ex-panel-' + i);
+        if (i === idx) {
+          panel.hidden = false;
+          tab.className = 'px-3 py-1.5 rounded bg-dark-surface-container-high border border-dark-primary text-dark-primary font-label text-label-sm cursor-pointer';
+        } else {
+          panel.hidden = true;
+          tab.className = 'px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm cursor-pointer';
+        }
+      }
+    }
+
+    function selectLessonTab(tabId) {
+      ['resumen', 'ejercicio', 'notas'].forEach(function (t) {
+        var tab = document.getElementById('tab-' + t);
+        var panel = document.getElementById('panel-' + t);
+        if (t === tabId) {
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'px-4 py-3 border-b-2 border-dark-primary text-dark-primary font-label text-label-lg cursor-pointer';
+          panel.hidden = false;
+        } else {
+          tab.setAttribute('aria-selected', 'false');
+          tab.className = 'px-4 py-3 border-b-2 border-transparent text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg cursor-pointer';
+          panel.hidden = true;
+        }
+      });
+    }
+
+    function markVideoCompleted() {
+      var btn = document.getElementById('btn-complete-video');
+      btn.innerHTML = '<span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified</span><span data-design-text-token="label-lg">Video 7 completado</span>';
+    }
+
+    /* Módulo 1: Simulador SVG Animado del Arquero de Cicerón */
+    var archerShots = 0;
+    var archerHits = 0;
+    var arrowAnimFrame = null;
+
+    function getBowSpecs(type) {
+      if (type === 'practica') return { powerFactor: 0.85, stability: 0.85, label: 'Arco de entrenamiento' };
+      if (type === 'precision') return { powerFactor: 1.05, stability: 1.25, label: 'Arco de precisión' };
+      return { powerFactor: 0.96, stability: 1.0, label: 'Arco clásico' };
+    }
+
+    function updateArcherPreview() {
+      var practiceEl = document.getElementById('archer-practice');
+      var tensionEl = document.getElementById('archer-tension');
+      var angleEl = document.getElementById('archer-angle');
+      var bowEl = document.getElementById('bow-type');
+      if (!practiceEl || !tensionEl || !angleEl || !bowEl) return;
+
+      var practice = Number(practiceEl.value);
+      var tension = Number(tensionEl.value);
+      var angle = Number(angleEl.value);
+
+      document.getElementById('val-practice').textContent = practice + ' / 10';
+      document.getElementById('val-tension').textContent = tension + '%';
+      document.getElementById('val-angle').textContent = angle + '°';
+
+      var pullX = 106 - ((tension - 45) / 55) * 20;
+      var bowString = document.getElementById('bow-string');
+      var bowStringLow = document.getElementById('bow-string-low');
+      if (bowString) bowString.setAttribute('x2', String(pullX));
+      if (bowStringLow) bowStringLow.setAttribute('x1', String(pullX));
+
+      var rad = (angle * Math.PI) / 180;
+      var startGuideX = pullX + 12;
+      var gy = 178 - Math.tan(rad) * (210 - startGuideX);
+      var aimGuide = document.getElementById('aim-guide');
+      if (aimGuide) {
+        aimGuide.setAttribute('x1', String(startGuideX));
+        aimGuide.setAttribute('y1', '178');
+        aimGuide.setAttribute('x2', '210');
+        aimGuide.setAttribute('y2', String(gy));
+      }
+
+      var arrow = document.getElementById('flying-arrow');
+      if (arrow && !arrowAnimFrame) {
+        arrow.setAttribute('transform', 'translate(' + (pullX + 12) + ', 178) rotate(' + (-angle) + ')');
+      }
+    }
+
+    function shootArrow() {
+      var practiceEl = document.getElementById('archer-practice');
+      var tensionEl = document.getElementById('archer-tension');
+      var angleEl = document.getElementById('archer-angle');
+      var bowEl = document.getElementById('bow-type');
+      var fateEl = document.getElementById('allow-fate');
+      var shootBtn = document.getElementById('btn-shoot');
+      if (!practiceEl || !tensionEl || !angleEl || !bowEl || !fateEl) return;
+
+      if (arrowAnimFrame) {
+        cancelAnimationFrame(arrowAnimFrame);
+        arrowAnimFrame = null;
+      }
+
+      var practice = Number(practiceEl.value);
+      var tension = Number(tensionEl.value);
+      var baseAngle = Number(angleEl.value);
+      var bowSpecs = getBowSpecs(bowEl.value);
+      var allowFate = fateEl.checked;
+
+      var maxJitter = ((11 - practice) / bowSpecs.stability) * 0.45;
+      var jitter = (Math.random() * 2 - 1) * maxJitter;
+      var launchAngleDeg = baseAngle + jitter;
+      var rad = (launchAngleDeg * Math.PI) / 180;
+
+      var speed = (6.8 + (tension / 100) * 5.2) * bowSpecs.powerFactor;
+      var vx = Math.cos(rad) * speed;
+      var vy = -Math.sin(rad) * speed;
+      var gravity = 0.115;
+
+      var windForce = allowFate ? (Math.random() * 2 - 1) * 0.055 : 0;
+      var targetShiftY = allowFate ? (Math.random() * 2 - 1) * 28 : 0;
+      var targetBaseY = 178;
+
+      var windLayer = document.getElementById('wind-layer');
+      var windLabel = document.getElementById('wind-label');
+      if (windLayer) windLayer.setAttribute('opacity', allowFate && Math.abs(windForce) > 0.008 ? '1' : '0');
+      if (windLabel && allowFate) windLabel.textContent = windForce < 0 ? 'Viento ascendente' : 'Viento descendente';
+
+      var startX = 114;
+      var startY = 178;
+      var x = startX;
+      var y = startY;
+      var pathD = 'M ' + startX.toFixed(1) + ' ' + startY.toFixed(1);
+      var currentTargetY = targetBaseY;
+      var step = 0;
+
+      if (shootBtn) shootBtn.disabled = true;
+
+      var arrow = document.getElementById('flying-arrow');
+      var pathEl = document.getElementById('arrow-path');
+      var targetGroup = document.getElementById('target-group');
+
+      function frame() {
+        step += 1;
+        if (x > 210 && allowFate) {
+          vy += windForce;
+          var progress = Math.min(1, (x - 210) / 385);
+          currentTargetY = targetBaseY + targetShiftY * progress;
+          if (targetGroup) targetGroup.setAttribute('transform', 'translate(595, ' + currentTargetY.toFixed(1) + ')');
+        }
+
+        vy += gravity;
+        x += vx;
+        y += vy;
+
+        pathD += ' L ' + x.toFixed(1) + ' ' + y.toFixed(1);
+        var rotDeg = (Math.atan2(vy, vx) * 180) / Math.PI;
+
+        if (arrow) arrow.setAttribute('transform', 'translate(' + x.toFixed(1) + ', ' + y.toFixed(1) + ') rotate(' + rotDeg.toFixed(1) + ')');
+        if (pathEl) pathEl.setAttribute('d', pathD);
+
+        var hitTargetX = x >= 586 && x <= 606;
+        var hitTargetY = Math.abs(y - currentTargetY) <= 34;
+        var outOfBounds = x >= 665 || y >= 268 || y <= 8 || step > 220;
+
+        if ((hitTargetX && hitTargetY) || outOfBounds) {
+          arrowAnimFrame = null;
+          if (shootBtn) shootBtn.disabled = false;
+
+          archerShots += 1;
+          var scored = hitTargetX && hitTargetY;
+          if (scored) archerHits += 1;
+
+          document.getElementById('stat-shots').textContent = String(archerShots);
+          document.getElementById('stat-hits').textContent = String(archerHits);
+          document.getElementById('stat-wind').textContent = !allowFate
+            ? 'Sin azar'
+            : ((windForce < 0 ? '↑ ' : '↓ ') + Math.abs(Math.round(targetShiftY)) + ' px');
+
+          var diag = document.getElementById('archer-diagnostic');
+          var prepSummary = 'Tu parte concluyó en el arco (' + bowSpecs.label + ', tensión ' + tension + '%, práctica ' + practice + '/10). ';
+          if (!allowFate) {
+            diag.className = scored
+              ? 'p-4 rounded bg-dark-secondary-container text-dark-on-secondary-container font-body text-body-sm'
+              : 'p-4 rounded bg-dark-surface-container border border-dark-primary text-dark-on-surface font-body text-body-sm';
+            diag.textContent = prepSummary + (scored
+              ? 'Sin factores externos, el disparo alcanzó el blanco.'
+              : 'Sin viento ni desplazamiento, ajusta tu tensión o dirección para calibrar tu técnica.');
+          } else {
+            diag.className = scored
+              ? 'p-4 rounded bg-dark-secondary-container text-dark-on-secondary-container font-body text-body-sm'
+              : 'p-4 rounded bg-dark-surface-container border border-dark-primary text-dark-on-surface font-body text-body-sm';
+            diag.textContent = prepSummary + (scored
+              ? 'La flecha dio en el blanco, pero tras cruzar la línea punteada el resultado dependió también del viento y del movimiento del objetivo.'
+              : 'La flecha no alcanzó el centro por factores fuera de tu control tras soltar (viento y desplazamiento del blanco). Preocuparse después es irrelevante.');
+          }
+          return;
+        }
+
+        arrowAnimFrame = requestAnimationFrame(frame);
+      }
+
+      arrowAnimFrame = requestAnimationFrame(frame);
+    }
+
+    function resetArcher() {
+      if (arrowAnimFrame) {
+        cancelAnimationFrame(arrowAnimFrame);
+        arrowAnimFrame = null;
+      }
+      var shootBtn = document.getElementById('btn-shoot');
+      if (shootBtn) shootBtn.disabled = false;
+      var pathEl = document.getElementById('arrow-path');
+      var windLayer = document.getElementById('wind-layer');
+      var targetGroup = document.getElementById('target-group');
+      var diag = document.getElementById('archer-diagnostic');
+      if (pathEl) pathEl.setAttribute('d', '');
+      if (windLayer) windLayer.setAttribute('opacity', '0');
+      if (targetGroup) targetGroup.setAttribute('transform', 'translate(595, 178)');
+      if (diag) {
+        diag.className = 'p-4 rounded bg-dark-secondary-container text-dark-on-secondary-container font-body text-body-sm';
+        diag.textContent = 'Ajusta tu práctica, arco, tensión y dirección a la derecha. Al presionar «Soltar la flecha», observa dónde termina tu control.';
+      }
+      updateArcherPreview();
+    }
+
+    /* Módulo 2: Clasificador de Control */
+    var classifierItems = [
+      { id: 0, text: 'Una crítica injusta de un colega en la oficina', ans: 'fuera', exp: 'La opinión o actitud ajena pertenece al exterior; tu respuesta tranquila sí depende de ti.' },
+      { id: 1, text: 'Tu reacción y pausa antes de responder un mensaje tenso', ans: 'bajo', exp: 'Exacto: elegir responder con templanza en lugar de impulsividad está bajo tu control.' },
+      { id: 2, text: 'El clima o la lluvia el día de una reunión importante', ans: 'fuera', exp: 'Correcto: las condiciones externas están completamente fuera de tu arco.' },
+      { id: 3, text: 'Las horas de preparación y estudio antes de una prueba', ans: 'bajo', exp: 'Así es: tu disciplina y esfuerzo previo dependen enteramente de ti.' },
+      { id: 4, text: 'Una demora imprevista en el tráfico de la ciudad', ans: 'fuera', exp: 'Exacto: la demora es externa; aprovechar ese tiempo con calma es tu elección.' },
+      { id: 5, text: 'Despertar por la mañana y decidir no quejarte', ans: 'bajo', exp: 'Así es: tu diálogo interno y tu actitud al iniciar el día están en tus manos.' },
+      { id: 6, text: 'La reputación o aprobación que recibes en redes sociales', ans: 'fuera', exp: 'Correcto: el juicio externo es un indiferente; actúa con rectitud sin depender del aplauso.' },
+      { id: 7, text: 'Recomponerte con coraje cuando una impresión dura te golpea', ans: 'bajo', exp: 'Exacto: sentir el impacto es humano, pero elegir levantarte y seguir depende de tu carácter.' }
+    ];
+    var classifierState = {};
+
+    function renderClassifier() {
+      var box = document.getElementById('classifier-container');
+      var scoreEl = document.getElementById('classifier-score');
+      var barEl = document.getElementById('classifier-bar');
+      var hits = 0;
+      box.innerHTML = '';
+      classifierItems.forEach(function (item) {
+        var chosen = classifierState[item.id];
+        if (chosen === item.ans) hits++;
+        var row = document.createElement('div');
+        row.className = 'p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-2.5';
+        row.innerHTML =
+          '<div class="flex flex-wrap items-center justify-between gap-3">' +
+            '<span class="font-body text-body-md text-dark-on-surface">' + item.text + '</span>' +
+            '<div class="flex items-center gap-2">' +
+              '<button type="button" onclick="answerClassifier(' + item.id + ',\'bajo\')" class="px-3 py-1.5 rounded font-label text-label-sm cursor-pointer ' + (chosen === 'bajo' ? 'bg-dark-secondary text-dark-on-secondary' : 'bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface') + '">Bajo mi control</button>' +
+              '<button type="button" onclick="answerClassifier(' + item.id + ',\'fuera\')" class="px-3 py-1.5 rounded font-label text-label-sm cursor-pointer ' + (chosen === 'fuera' ? 'bg-dark-primary text-dark-on-primary' : 'bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface') + '">Fuera de mi control</button>' +
+            '</div>' +
+          '</div>' +
+          (chosen ? '<p class="font-body text-body-sm ' + (chosen === item.ans ? 'text-dark-secondary' : 'text-dark-error') + '">' + (chosen === item.ans ? 'Correcto: ' : 'Revisa el límite del arco: ') + item.exp + '</p>' : '');
+        box.appendChild(row);
+      });
+      scoreEl.textContent = hits + ' / ' + classifierItems.length + ' aciertos';
+      if (barEl) barEl.style.width = ((hits / classifierItems.length) * 100) + '%';
+    }
+
+    function answerClassifier(id, val) {
+      classifierState[id] = val;
+      renderClassifier();
+    }
+
+    function resetClassifier() {
+      classifierState = {};
+      renderClassifier();
+    }
+
+    /* Módulo 3: Simplificación de Marco Aurelio */
+    var simplificationCards = [
+      { title: 'Una mala calificación o error', drama: '«Arruiné todo mi esfuerzo; soy incapaz y nunca lo lograré.»', obj: '«Es solo un resultado más entre miles que tendré; indica qué debo corregir hoy.»', flipped: false },
+      { title: 'Alguien te habla con enojo', drama: '«Me faltó el respeto a propósito; tengo que devolverle el golpe.»', obj: '«Son palabras emitidas por alguien confundido. Su carácter no define el mío.»', flipped: false },
+      { title: 'Una parrilla de res o un lujo', drama: '«Necesito este manjar o exceso ahora mismo para sentirme pleno.»', obj: '«Es carne asada y proteína pasajera; mi serenidad vale más que un impulso breve.»', flipped: false },
+      { title: 'La fama o el aplauso ajeno', drama: '«Si no me reconocen en público, mi trabajo no tiene valor.»', obj: '«Son sonidos de lenguas que cambian de opinión; lo que importa es la rectitud de mi obra.»', flipped: false },
+      { title: 'Un retraso en el tráfico', drama: '«¡Qué día terrible! Todo conspira para hacerme perder el tiempo.»', obj: '«Hay varios vehículos detenidos delante de mí; puedo usar estos minutos para respirar y pensar.»', flipped: false },
+      { title: 'Un halago o ascenso', drama: '«Ahora sí soy superior a los demás y tengo el éxito asegurado.»', obj: '«Es una circunstancia externa favorable (indiferente preferido); exige mayor responsabilidad y humildad.»', flipped: false }
+    ];
+
+    function renderSimplification() {
+      var grid = document.getElementById('simplification-grid');
+      var toggleAllBtn = document.getElementById('btn-toggle-all-lens');
+      grid.innerHTML = '';
+      var allFlipped = true;
+      simplificationCards.forEach(function (c, idx) {
+        if (!c.flipped) allFlipped = false;
+        var el = document.createElement('article');
+        el.className = 'p-5 rounded-md border flex flex-col justify-between gap-4 transition-colors duration-state-change ' + (c.flipped ? 'bg-dark-secondary-container text-dark-on-secondary-container border-dark-secondary' : 'bg-dark-surface-container-low border-dark-outline-variant');
+        el.innerHTML =
+          '<div class="flex flex-col gap-2">' +
+            '<span class="font-label text-label-sm ' + (c.flipped ? 'text-dark-on-secondary-container' : 'text-dark-primary') + '">' + (c.flipped ? 'Cómo es objetivamente' : 'Cómo lo dramatiza la mente') + '</span>' +
+            '<h3 class="font-title text-title-md">' + c.title + '</h3>' +
+            '<p class="font-headline text-headline-sm italic">' + (c.flipped ? c.obj : c.drama) + '</p>' +
+          '</div>' +
+          '<button type="button" onclick="toggleSimplification(' + idx + ')" class="px-3.5 py-2 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface font-label text-label-sm hover:border-dark-primary cursor-pointer">' +
+            (c.flipped ? 'Ver dramatización' : 'Simplificar objetivamente') +
+          '</button>';
+        grid.appendChild(el);
+      });
+      if (toggleAllBtn) toggleAllBtn.textContent = allFlipped ? 'Restaurar dramatización' : 'Simplificar todas';
+    }
+
+    function toggleSimplification(idx) {
+      simplificationCards[idx].flipped = !simplificationCards[idx].flipped;
+      renderSimplification();
+    }
+
+    function toggleAllSimplifications() {
+      var allFlipped = simplificationCards.every(function (c) { return c.flipped; });
+      simplificationCards.forEach(function (c) { c.flipped = !allFlipped; });
+      renderSimplification();
+    }
+
+    /* Módulo 4: Cuaderno Kephalaia */
+    var kephalaiaItems = [
+      { text: 'No hay virtud en lo que no se siente: si caigo, tomo coraje, me recompongo y sigo.', virtue: 'Coraje (Andreía)', reps: 2 },
+      { text: 'Solo controlo mi arco antes de soltar la flecha; después, preocuparse es irrelevante.', virtue: 'Sabiduría (Phrónesis)', reps: 3 },
+      { text: 'La mayor venganza contra quien te agrede es no volverte como él.', virtue: 'Templanza (Sophrosýne)', reps: 1 },
+      { text: 'Despertar por la mañana y no quejarse ante lo que no depende de mí.', virtue: 'Templanza (Sophrosýne)', reps: 2 },
+      { text: 'No elegimos las circunstancias externas, pero sí elegimos cómo respondemos ante ellas.', virtue: 'Sabiduría (Phrónesis)', reps: 1 }
+    ];
+
+    function renderKephalaiaDeck() {
+      var deck = document.getElementById('kephalaia-deck');
+      deck.innerHTML = '';
+      kephalaiaItems.forEach(function (k, idx) {
+        var card = document.createElement('div');
+        card.className = 'p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-wrap items-center justify-between gap-3';
+        card.innerHTML =
+          '<div class="flex flex-col gap-1 flex-1 min-w-[220px]">' +
+            '<span class="font-label text-label-sm text-dark-primary">' + k.virtue + '</span>' +
+            '<p class="font-headline text-headline-sm text-dark-on-surface italic">«' + k.text + '»</p>' +
+          '</div>' +
+          '<button type="button" onclick="practiceKephalaia(' + idx + ')" class="px-3.5 py-2 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm cursor-pointer">Practicado (' + k.reps + ')</button>';
+        deck.appendChild(card);
+      });
+    }
+
+    function practiceKephalaia(idx) {
+      kephalaiaItems[idx].reps += 1;
+      renderKephalaiaDeck();
+    }
+
+    function addKephalaiaEntry(e) {
+      e.preventDefault();
+      var inp = document.getElementById('keph-new-text');
+      var sel = document.getElementById('keph-new-virtue');
+      var txt = inp.value.trim();
+      if (txt.length < 5) return;
+      kephalaiaItems.unshift({ text: txt, virtue: sel.value, reps: 1 });
+      inp.value = '';
+      renderKephalaiaDeck();
+    }
+
+    /* Quiz de Temporada (4 preguntas) */
+    var quizQuestions = [
+      {
+        q: 'Según la ética estoica, ¿qué papel cumplen el dinero, la salud o el prestigio frente a las cuatro virtudes cardinales?',
+        opts: [
+          { t: 'A) Son bienes absolutos indispensables para alcanzar la Eudaimonía.', ok: false },
+          { t: 'B) Son "indiferentes preferidos": útiles para practicar la virtud, pero sin poder para quitar la paz mental.', ok: true },
+          { t: 'C) Deben rechazarse por completo porque corrompen el carácter.', ok: false }
+        ],
+        exp: 'Para los estoicos, solo la virtud es el bien verdadero; salud o bienes externos son indiferentes preferidos.'
+      },
+      {
+        q: 'En la analogía del arquero de Cicerón, ¿en qué momento exacto termina tu control?',
+        opts: [
+          { t: 'A) En el instante en que la flecha abandona el arco.', ok: true },
+          { t: 'B) Cuando la flecha toca el blanco.', ok: false },
+          { t: 'C) Nunca termina si entrenaste lo suficiente.', ok: false }
+        ],
+        exp: 'Controlas tu práctica, arco, tensión y puntería; tras soltar, el viento y el resultado pertenecen al destino.'
+      },
+      {
+        q: '¿Cuál es el orden de las 3 Disciplinas frente a una impresión (Phantasia Kataléptiké)?',
+        opts: [
+          { t: 'A) Represión, silencio y olvido.', ok: false },
+          { t: 'B) Disciplina del Deseo, de la Acción y del Asentimiento.', ok: true },
+          { t: 'C) Lógica, Física y Retórica.', ok: false }
+        ],
+        exp: 'Epicteto organiza la práctica diaria en deseo, acción y asentimiento ante cada impresión.'
+      },
+      {
+        q: '¿Para qué sirve la técnica Kephalaia recomendada por Marco Aurelio?',
+        opts: [
+          { t: 'A) Para condensar dogmas en frases breves y repetirlas hasta reeducar la mente.', ok: true },
+          { t: 'B) Para memorizar biografías completas sin aplicarlas.', ok: false },
+          { t: 'C) Para reprimir cualquier emoción ante la pérdida.', ok: false }
+        ],
+        exp: 'Las mini oraciones permiten recordar al instante un principio estoico cuando surge una impresión difícil.'
+      }
+    ];
+    var quizIdx = 0;
+
+    function renderQuiz() {
+      var item = quizQuestions[quizIdx];
+      document.getElementById('quiz-progress-label').textContent = 'Pregunta ' + (quizIdx + 1) + ' de ' + quizQuestions.length;
+      document.getElementById('quiz-progress-bar').style.width = ((quizIdx + 1) / quizQuestions.length * 100) + '%';
+      document.getElementById('quiz-question-text').textContent = item.q;
+      document.getElementById('quiz-feedback').hidden = true;
+      var list = document.getElementById('quiz-options-list');
+      list.innerHTML = '';
+      item.opts.forEach(function (opt) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'quiz-opt p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-left hover:border-dark-primary transition-colors duration-state-change cursor-pointer';
+        b.innerHTML = '<span class="font-body text-body-md text-dark-on-surface">' + opt.t + '</span>';
+        b.onclick = function () { selectQuizOption(b, opt.ok, item.exp); };
+        list.appendChild(b);
+      });
+      document.getElementById('quiz-next-btn').querySelector('span').textContent = quizIdx < quizQuestions.length - 1 ? 'Siguiente pregunta' : 'Finalizar y volver a clase';
+    }
+
+    function selectQuizOption(el, isCorrect, exp) {
+      document.querySelectorAll('.quiz-opt').forEach(function (opt) {
+        opt.classList.remove('border-dark-secondary', 'border-dark-error', 'bg-dark-surface-container-high');
+        opt.classList.add('border-dark-outline-variant', 'bg-dark-surface-container-low');
+      });
+      el.classList.remove('border-dark-outline-variant', 'bg-dark-surface-container-low');
+      el.classList.add('bg-dark-surface-container-high', isCorrect ? 'border-dark-secondary' : 'border-dark-error');
+      document.getElementById('quiz-feedback-title').textContent = isCorrect ? '¡Correcto!' : 'Revisa este principio:';
+      document.getElementById('quiz-feedback-body').textContent = exp;
+      document.getElementById('quiz-feedback').hidden = false;
+    }
+
+    function nextQuizQuestion() {
+      if (quizIdx < quizQuestions.length - 1) {
+        quizIdx += 1;
+        renderQuiz();
+      } else {
+        quizIdx = 0;
+        switchCampusMode('video');
+      }
+    }
+
+    function resetQuiz() {
+      quizIdx = 0;
+      renderQuiz();
+    }
+
+    /* Módulo 5: Phantasia Kataléptiké (3 Disciplinas) */
+    var phantasiaScenarios = [
+      {
+        impression: 'Impresión inicial: «Esta calificación arruina todo mi esfuerzo; soy incapaz.»',
+        disciplines: [
+          { title: 'Disciplina del Deseo', body: 'No desear resultados pasados fuera de tu alcance, sino estudiar con rigor en el siguiente intento.' },
+          { title: 'Disciplina de la Acción', body: 'Revisar los errores con calma, corregir la técnica de estudio y actuar sin quejas.' },
+          { title: 'Disciplina del Asentimiento', body: 'Frenar el juicio exagerado («soy incapaz») y asentir solo a la verdad objetiva: «Es una nota más entre miles».' }
+        ]
+      },
+      {
+        impression: 'Impresión inicial: «Su actitud me provoca; merece que le responda con el mismo enojo.»',
+        disciplines: [
+          { title: 'Disciplina del Deseo', body: 'No pretender que la naturaleza carezca de personas difíciles; desear conservar tu propia serenidad y rectitud.' },
+          { title: 'Disciplina de la Acción', body: 'Recordar a Marco Aurelio: la mayor venganza es no volverte como quien te agrede. Responder con firmeza y templanza.' },
+          { title: 'Disciplina del Asentimiento', body: 'Distinguir la ofensa ajena de tu propio daño: su conducta es externa; tu juicio y tu actitud dependen de ti.' }
+        ]
+      },
+      {
+        impression: 'Impresión inicial: «El dolor me desborda y perdí la calma; ya fallé como estoico.»',
+        disciplines: [
+          { title: 'Disciplina del Deseo', body: 'Aceptar con humildad humana el impacto de lo inevitable: sentir dolor ante una pérdida es natural.' },
+          { title: 'Disciplina de la Acción', body: 'Si la impresión dura te desbalancea, tu acción siguiente es recomponerte, tomar coraje y seguir adelante.' },
+          { title: 'Disciplina del Asentimiento', body: 'Rechazar el mito de la frialdad: «no hay virtud en lo que no se siente»; la virtud reside en levantarse tras el embate.' }
+        ]
+      },
+      {
+        impression: 'Impresión inicial: «Me criticaron injustamente frente al equipo; quieren desacreditarme.»',
+        disciplines: [
+          { title: 'Disciplina del Deseo', body: 'No atar tu paz mental a la aprobación constante de otros; desear únicamente actuar con integridad.' },
+          { title: 'Disciplina de la Acción', body: 'Escuchar si hay algo útil en el comentario y responder con datos objetivos, sin caer en represalias.' },
+          { title: 'Disciplina del Asentimiento', body: 'Separar el hecho («alguien expresó una opinión dura») del juicio («me han humillado»): su juicio le pertenece a quien lo emite.' }
+        ]
+      },
+      {
+        impression: 'Impresión inicial: «Este retraso inesperado arruinó todo mi día; nada sale como planeo.»',
+        disciplines: [
+          { title: 'Disciplina del Deseo', body: 'Alinear tus expectativas con la realidad cambiante (Amor Fati): los imprevistos forman parte de cualquier jornada.' },
+          { title: 'Disciplina de la Acción', body: 'Aprovechar el tiempo de espera para leer, respirar o reorganizar tus prioridades sin frustración.' },
+          { title: 'Disciplina del Asentimiento', body: 'Reemplazar la catástrofe mental por la realidad simple: «Un tramo del plan cambió; el resto del día sigue disponible».' }
+        ]
+      },
+      {
+        impression: 'Impresión inicial: «Todos me elogian; por fin demostré que soy superior al resto.»',
+        disciplines: [
+          { title: 'Disciplina del Deseo', body: 'No volverte dependiente del aplauso ni temer el día en que la fama o el reconocimiento disminuyan.' },
+          { title: 'Disciplina de la Acción', body: 'Mantener la humildad, agradecer con sencillez y seguir cumpliendo tus deberes con el mismo cuidado.' },
+          { title: 'Disciplina del Asentimiento', body: 'Recordar que el elogio es un indiferente externo: no añade virtud real ni cambia quién eres en tu ciudadela interior.' }
+        ]
+      }
+    ];
+    var activeScenario = 0;
+    var activeDiscipline = 0;
+
+    function selectScenario(idx) {
+      activeScenario = idx;
+      for (var i = 0; i < 6; i++) {
+        var b = document.getElementById('scen-btn-' + i);
+        if (b) {
+          b.className = i === idx
+            ? 'px-4 py-2 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer'
+            : 'px-4 py-2 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-sm cursor-pointer';
+        }
+      }
+      renderPhantasia();
+    }
+
+    function selectDiscipline(idx) {
+      activeDiscipline = idx;
+      for (var i = 0; i < 3; i++) {
+        var t = document.getElementById('disc-tile-' + i);
+        if (t) {
+          t.className = i === idx
+            ? 'p-4 rounded-md bg-dark-surface-container-high border border-dark-primary text-left flex flex-col gap-1 cursor-pointer'
+            : 'p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-left flex flex-col gap-1 cursor-pointer';
+        }
+      }
+      renderPhantasia();
+    }
+
+    function renderPhantasia() {
+      var box = document.getElementById('phantasia-detail');
+      if (!box) return;
+      var sc = phantasiaScenarios[activeScenario];
+      var disc = sc.disciplines[activeDiscipline];
+      box.innerHTML =
+        '<span class="font-body text-body-sm text-dark-primary italic">' + sc.impression + '</span>' +
+        '<h3 class="font-title text-title-md text-dark-on-surface">' + disc.title + '</h3>' +
+        '<p class="font-body text-body-md text-dark-on-surface-variant">' + disc.body + '</p>';
+    }
+
+    /* Módulo 6: Hablar como un Estoico */
+    var mindTiers = [
+      {
+        level: 'Mentes ordinarias · Hablan sobre personas',
+        desc: 'La atención queda atrapada en quién dijo qué, en el chisme, la crítica o el reproche personal.',
+        examples: [
+          { tag: 'Trabajo', quote: '«¿Viste lo injusto e insoportable que estuvo hoy en la reunión? Siempre busca perjudicar.»' },
+          { tag: 'Vida cotidiana', quote: '«Mi vecino es un desconsiderado; nunca saluda y siempre hace ruido a propósito.»' }
+        ]
+      },
+      {
+        level: 'Mentes evolucionadas · Hablan sobre eventos',
+        desc: 'Superan el ataque personal y observan los hechos, procesos y acontecimientos que ocurrieron.',
+        examples: [
+          { tag: 'Trabajo', quote: '«Hoy surgieron desacuerdos en la reunión por falta de claridad en los plazos y responsabilidades.»' },
+          { tag: 'Vida cotidiana', quote: '«Esta semana hubo más ruido en el edificio porque están realizando reparaciones en el piso superior.»' }
+        ]
+      },
+      {
+        level: 'Grandes mentes · Hablan sobre ideas',
+        desc: 'Elevan la mirada hacia los principios, las virtudes, las causas profundas y lo que puede aprenderse.',
+        examples: [
+          { tag: 'Trabajo', quote: '«¿Cómo podemos diseñar criterios más justos y responder con templanza cuando la presión aumenta?»' },
+          { tag: 'Vida cotidiana', quote: '«¿Qué nos enseña la convivencia sobre la paciencia, el respeto mutuo y el cuidado de la serenidad?»' }
+        ]
+      }
+    ];
+    var activeMindTier = 0;
+
+    function selectMindTier(idx) {
+      activeMindTier = idx;
+      for (var i = 0; i < 3; i++) {
+        var btn = document.getElementById('mind-btn-' + i);
+        if (btn) {
+          btn.className = i === idx
+            ? 'p-4 rounded-md bg-dark-surface-container-high border border-dark-primary text-left flex flex-col gap-1 cursor-pointer'
+            : 'p-4 rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-left flex flex-col gap-1 cursor-pointer';
+        }
+      }
+      renderMindTier();
+    }
+
+    function renderMindTier() {
+      var box = document.getElementById('mind-detail');
+      if (!box) return;
+      var t = mindTiers[activeMindTier];
+      var examplesHtml = t.examples.map(function (ex) {
+        return '<div class="pt-3 border-t border-dark-outline-variant/40 flex flex-col gap-1">' +
+          '<span class="font-mono text-xs opacity-80">' + ex.tag + '</span>' +
+          '<blockquote class="font-headline text-headline-sm italic">' + ex.quote + '</blockquote>' +
+          '</div>';
+      }).join('');
+      box.innerHTML =
+        '<span class="font-label text-label-sm">' + t.level + '</span>' +
+        '<p class="font-body text-body-md">' + t.desc + '</p>' +
+        examplesHtml;
+    }
+
+    updateArcherPreview();
+    renderClassifier();
+    renderSimplification();
+    renderKephalaiaDeck();
+    renderPhantasia();
+    renderMindTier();
+    renderQuiz();
+  </script>
+
+  <!-- MODAL DE PERFIL DEL USUARIO (FOTO, DATOS Y SALIR) -->
+  <dialog
+    id="profile-dialog"
+    aria-labelledby="profile-modal-title"
+    class="w-[calc(100%-24px)] max-w-md rounded-xl bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant p-6 backdrop:bg-black/80"
+  >
+    <header class="flex items-start justify-between gap-4 pb-4 border-b border-dark-outline-variant">
+      <div>
+        <span class="font-mono text-[11px] uppercase tracking-widest text-dark-primary">Cuenta del estudiante</span>
+        <h2 id="profile-modal-title" class="font-headline text-headline-sm text-dark-on-surface">Tu perfil del Campus</h2>
+      </div>
+      <button
+        type="button"
+        id="close-profile-modal-btn"
+        aria-label="Cerrar perfil"
+        class="w-9 h-9 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface flex items-center justify-center cursor-pointer"
+      >
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <form id="profile-form" class="pt-5 flex flex-col gap-5">
+      <!-- Selector de foto de perfil -->
+      <div class="flex items-center gap-4">
+        <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-dark-primary bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center shrink-0">
+          <img id="modal-avatar-img" src="" alt="Vista previa de foto de perfil" hidden class="w-full h-full object-cover">
+          <span id="modal-avatar-initials" class="font-headline text-headline-sm">MR</span>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <p class="font-label text-label-sm text-dark-on-surface">Foto de perfil</p>
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="profile-photo-input" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-dark-primary text-dark-on-primary font-label text-xs hover:bg-dark-primary-container transition-colors cursor-pointer">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">photo_camera</span>
+              <span>Cambiar foto</span>
+            </label>
+            <input id="profile-photo-input" type="file" accept="image/*" hidden>
+
+            <button
+              type="button"
+              id="remove-photo-btn"
+              hidden
+              class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-dark-outline-variant text-dark-on-surface-variant hover:border-dark-error hover:text-dark-error font-label text-xs transition-colors cursor-pointer"
+            >
+              <span>Quitar</span>
+            </button>
+          </div>
+          <p class="font-body text-xs text-dark-on-surface-variant">JPG, PNG o WebP · Se sincroniza con tu cuenta.</p>
+        </div>
+      </div>
+
+      <!-- Datos editables -->
+      <div class="flex flex-col gap-3.5">
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-dark-on-surface-variant">Nombre completo (aparece en tu certificado)</span>
+          <input
+            id="profile-name-input"
+            type="text"
+            required
+            placeholder="Ej. Marcelo Robles"
+            class="rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface text-body-md px-3.5 py-2.5 focus:border-dark-primary focus:ring-dark-primary"
+          >
+        </label>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-dark-on-surface-variant">Correo electrónico</span>
+          <input
+            id="profile-email-input"
+            type="email"
+            required
+            placeholder="marcelo@ciudadela.pe"
+            class="rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface text-body-md px-3.5 py-2.5 focus:border-dark-primary focus:ring-dark-primary"
+          >
+        </label>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-dark-on-surface-variant">Tu propósito estoico (opcional)</span>
+          <input
+            id="profile-bio-input"
+            type="text"
+            maxlength="90"
+            placeholder="Ej. Entrenar serenidad y claridad cada día"
+            class="rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface text-body-sm px-3.5 py-2 focus:border-dark-primary focus:ring-dark-primary"
+          >
+        </label>
+      </div>
+
+      <footer class="pt-4 border-t border-dark-outline-variant flex items-center justify-between gap-3">
+        <button
+          type="button"
+          id="modal-logout-btn"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded border border-dark-outline-variant text-dark-error hover:border-dark-error font-label text-xs transition-colors cursor-pointer"
+        >
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">logout</span>
+          <span>Salir del Campus</span>
+        </button>
+
+        <button
+          type="submit"
+          class="inline-flex items-center gap-1.5 px-5 py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-sm hover:bg-dark-primary-container transition-colors cursor-pointer"
+        >
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">save</span>
+          <span>Guardar cambios</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-client.js?v=1"></script>
+  <script src="js/campus-engine.js?v=3"></script>
+</body></html>

@@ -1,0 +1,453 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introducción e Invitación — La Ciudadela Interior (Prokoptôn)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: '#F4F1EA',
+            parchment: '#EAE5D9',
+            ink: '#1C1B18',
+            'ink-muted': '#57534B',
+            terracotta: '#A8573B',
+            'terracotta-light': '#E08B6D',
+            'terracotta-dark': '#87432B',
+            olive: '#2E3D2F',
+            'olive-soft': '#DCE4DC',
+            charcoal: '#151412',
+            'charcoal-card': '#201E1B',
+            'stroke-warm': '#D8D1C5',
+            'stroke-dark': '#34312C',
+            ivory: '#F4F1EA',
+            'ivory-muted': '#C8C2B6'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', '"Crimson Pro"', 'serif'],
+            sans: ['"Commissioner"', 'sans-serif'],
+            mono: ['"Source Code Pro"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .scrolly-reveal { transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease; }
+  </style>
+</head>
+<body class="bg-stone text-ink font-sans antialiased selection:bg-terracotta selection:text-ivory">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER EDITORIAL MINIMALISTA -->
+    <header class="sticky top-0 z-50 bg-charcoal/95 text-ivory border-b border-stroke-dark backdrop-blur-md">
+      <div class="max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between gap-4">
+        <a href="#acto-1-hero" class="flex items-center gap-3.5">
+          <img src="assets/logo-ciudadela.png" alt="La Ciudadela Interior" class="w-12 h-12 rounded-lg object-cover border border-terracotta shadow">
+          <div class="flex flex-col">
+            <span class="font-serif text-2xl font-semibold leading-none text-ivory">La Ciudadela Interior</span>
+            <span class="font-mono text-[11px] tracking-widest uppercase text-ivory-muted mt-1">Prokoptôn · Carta Visual</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 text-sm text-ivory-muted">
+          <a href="#acto-1-hero" class="text-ivory font-semibold border-b-2 border-terracotta-light pb-0.5">Introducción</a>
+          <a href="curso.html" class="hover:text-ivory transition-colors">El Curso</a>
+          <a href="curso.html#escena-temario" class="hover:text-ivory transition-colors">Temporadas</a>
+          <a href="pago.html" class="hover:text-ivory transition-colors">Inscripción</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="curso.html" class="hidden sm:inline-flex items-center px-4 py-2 rounded bg-terracotta text-ivory text-xs font-semibold hover:bg-terracotta-dark transition-colors">
+            Ver el Curso
+          </a>
+          <a href="campus.html" class="inline-flex items-center px-4 py-2 rounded border border-ivory-muted/40 text-ivory text-xs font-semibold hover:border-ivory transition-colors">
+            Entrar al Campus
+          </a>
+        </div>
+      </div>
+      <!-- Barra de progreso de lectura -->
+      <div class="w-full h-0.5 bg-stroke-dark">
+        <div id="scroll-progress-bar" class="h-full w-0 bg-terracotta transition-all duration-150"></div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- ====================================================================
+           ACTO 1: LA PORTADA Y EL ESPEJO (CONEXIÓN E IDENTIFICACIÓN)
+           ==================================================================== -->
+      <section id="acto-1-hero" class="relative min-h-[1024px] flex flex-col justify-between bg-charcoal text-ivory overflow-hidden border-b border-stroke-dark" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <img id="hero-parallax-img" src="assets/intro/image_1.png" alt="Escultura clásica serena en el centro de un entorno urbano en movimiento" class="absolute inset-0 w-full h-full object-cover opacity-55">
+        <div class="absolute inset-0 bg-gradient-to-b from-charcoal/70 via-charcoal/55 to-charcoal"></div>
+
+        <div class="relative max-w-[1280px] mx-auto w-full px-8 pt-24 pb-12 flex-1 flex flex-col justify-center">
+          <div class="max-w-3xl flex flex-col gap-6">
+            <span class="font-mono text-xs uppercase tracking-widest text-terracotta-light bg-charcoal/80 border border-terracotta-light/40 self-start px-3.5 py-1.5 rounded-full">
+              Curso de Estoicismo Práctico · Acto I
+            </span>
+            <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold leading-none text-ivory text-balance">
+              No es lo que te pasa. Es lo que haces en los 10 segundos siguientes.
+            </h1>
+            <p class="text-lg sm:text-xl text-ivory-muted max-w-2xl leading-relaxed text-pretty">
+              Una guía práctica de <strong class="text-ivory font-semibold">estoicismo</strong> para dejar de perder tu paz en el tráfico, las pantallas, las opiniones ajenas y los imprevistos que no puedes controlar.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#presentacion-curso" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors">
+                <span>Descubrir el curso</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">south</span>
+              </a>
+              <a href="curso.html" class="inline-flex items-center gap-2 px-6 py-3.5 rounded border border-ivory-muted/40 bg-charcoal/60 text-ivory font-semibold text-sm hover:border-ivory transition-colors">
+                <span>Ir directo al programa</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Indicador animado de scroll -->
+        <div class="relative max-w-[1280px] mx-auto w-full px-8 pb-10 flex items-center justify-center">
+          <a href="#presentacion-curso" class="inline-flex flex-col items-center gap-2 text-ivory-muted hover:text-ivory transition-colors">
+            <span class="font-mono text-xs tracking-wider uppercase">Desliza para conocer el curso de estoicismo</span>
+            <span class="material-symbols-outlined text-[24px] text-terracotta-light animate-bounce" aria-hidden="true">keyboard_double_arrow_down</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- PRESENTACIÓN DESTACADA DEL CURSO: LA CIUDADELA INTERIOR · ESTOICISMO -->
+      <section id="presentacion-curso" aria-labelledby="curso-brand-heading" class="bg-charcoal text-ivory py-20 border-b border-stroke-dark">
+        <div class="max-w-[1200px] mx-auto px-8 flex flex-col items-center text-center gap-6">
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal-card border border-terracotta-light/50 font-mono text-xs uppercase tracking-[0.22em] text-terracotta-light">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">account_balance</span>
+            <span>Curso Online de Estoicismo Práctico</span>
+          </span>
+
+          <h2 id="curso-brand-heading" class="font-serif text-5xl sm:text-6xl lg:text-8xl font-semibold tracking-tight leading-none text-ivory text-balance">
+            La Ciudadela Interior
+          </h2>
+
+          <p class="font-serif italic text-2xl sm:text-3xl text-terracotta-light max-w-3xl">
+            Entrenamiento moderno en Estoicismo: la filosofía de Marco Aurelio, Séneca y Epicteto llevada a tu día a día.
+          </p>
+
+          <p class="text-base sm:text-lg text-ivory-muted max-w-2xl leading-relaxed text-pretty">
+            Un programa práctico de <strong class="text-ivory font-semibold">estoicismo aplicado</strong> diseñado para fortalecer tu claridad mental, dominar la dicotomía del control y entrenar tu serenidad con 15 episodios en video, 6 laboratorios interactivos, quizzes y certificado final.
+          </p>
+
+          <div class="w-full max-w-4xl grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 text-left">
+            <div class="p-5 rounded-lg bg-charcoal-card border border-stroke-dark flex flex-col gap-1.5">
+              <span class="font-mono text-xs uppercase tracking-wider text-terracotta-light">01 · Estoicismo Real</span>
+              <strong class="font-serif text-xl text-ivory">Filosofía práctica</strong>
+              <p class="text-sm text-ivory-muted">Sin teoría pesada: herramientas de Zenón, Epicteto, Séneca y Marco Aurelio para tu semana.</p>
+            </div>
+            <div class="p-5 rounded-lg bg-charcoal-card border border-stroke-dark flex flex-col gap-1.5">
+              <span class="font-mono text-xs uppercase tracking-wider text-terracotta-light">02 · Campus Interactivo</span>
+              <strong class="font-serif text-xl text-ivory">15 clases y 6 simuladores</strong>
+              <p class="text-sm text-ivory-muted">Videos en 3 temporadas, progreso guardado, notas personales, cuaderno Kephalaia y quizzes.</p>
+            </div>
+            <div class="p-5 rounded-lg bg-charcoal-card border border-stroke-dark flex flex-col gap-1.5">
+              <span class="font-mono text-xs uppercase tracking-wider text-terracotta-light">03 · Acceso de por vida</span>
+              <strong class="font-serif text-xl text-ivory">A tu propio ritmo</strong>
+              <p class="text-sm text-ivory-muted">Estudia desde cualquier dispositivo, desbloquea 4 libros clásicos y obtén tu certificado.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+            <a href="curso.html" class="inline-flex items-center gap-2 px-7 py-3.5 rounded bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors">
+              <span>Explorar el curso de Estoicismo</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="campus.html" class="inline-flex items-center gap-2 px-6 py-3.5 rounded border border-ivory-muted/40 bg-charcoal-card text-ivory font-semibold text-sm hover:border-ivory transition-colors">
+              <span>Ver Campus del Estudiante</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. SECCIÓN SCROLL DE DOLORES COTIDIANOS (5 ESCENAS ALTERNADAS) -->
+      <section id="acto-1-dolores" class="bg-stone text-ink py-20 border-b border-stroke-warm">
+        <div class="max-w-[1200px] mx-auto px-8 flex flex-col gap-24">
+
+          <!-- Intro del bloque de dolores -->
+          <div class="max-w-2xl flex flex-col gap-3">
+            <span class="font-mono text-xs uppercase tracking-widest text-terracotta">Cinco escenas de la vida moderna</span>
+            <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-ink leading-tight text-balance">
+              ¿Reconoces en cuál de estos momentos entregas tu serenidad?
+            </h2>
+          </div>
+
+          <!-- ESCENA 1 (Imagen Izquierda / Texto Derecha) -->
+          <article class="scrolly-reveal grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 rounded-xl overflow-hidden border border-stroke-warm shadow-md bg-parchment">
+              <img src="assets/intro/image_2.png" alt="Vista desde el interior de un auto bajo la lluvia en un embotellamiento nocturno" class="w-full aspect-[4/3] object-cover">
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-4 lg:pl-6">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-xs uppercase tracking-widest text-terracotta">Escena 01</span>
+                <span class="h-px flex-1 bg-stroke-warm"></span>
+                <span class="font-mono text-xs text-ink-muted">Lo que no controlas</span>
+              </div>
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-ink leading-snug">
+                El bucle del atasco y la prisa
+              </h3>
+              <p class="text-base sm:text-lg text-ink-muted leading-relaxed text-pretty">
+                Son las 8:05 de la mañana. El transporte lleva veinte minutos detenido o el tráfico no avanza. Tocar el claxon y apretar los dientes no hará que los autos se muevan, pero ese mal humor ya te arruinó el resto del día.
+              </p>
+            </div>
+          </article>
+
+          <!-- ESCENA 2 (Texto Izquierda / Imagen Derecha) -->
+          <article class="scrolly-reveal grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 order-2 lg:order-1 flex flex-col gap-4 lg:pr-6">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-xs uppercase tracking-widest text-terracotta">Escena 02</span>
+                <span class="h-px flex-1 bg-stroke-warm"></span>
+                <span class="font-mono text-xs text-ink-muted">Juicios apresurados</span>
+              </div>
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-ink leading-snug">
+                El mensaje en «visto» y la trampa de la mente
+              </h3>
+              <p class="text-base sm:text-lg text-ink-muted leading-relaxed text-pretty">
+                Escribiste algo importante. Lo leyeron y no respondieron. En dos segundos tu mente ya inventó una historia completa: «me está ignorando», «está molesto». Te crees tu primera impresión y la mitad del enojo nace antes de saber la verdad.
+              </p>
+            </div>
+            <div class="lg:col-span-6 order-1 lg:order-2 rounded-xl overflow-hidden border border-stroke-warm shadow-md bg-parchment">
+              <img src="assets/intro/image_3.png" alt="Persona iluminada por la pantalla del celular en una habitación tenue" class="w-full aspect-[4/3] object-cover">
+            </div>
+          </article>
+
+          <!-- ESCENA 3 (Imagen Izquierda / Texto Derecha) -->
+          <article class="scrolly-reveal grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 rounded-xl overflow-hidden border border-stroke-warm shadow-md bg-parchment">
+              <img src="assets/intro/image_4.png" alt="Escritorio saturado con listas de pendientes, tazas de café vacías y calendario lleno" class="w-full aspect-[4/3] object-cover">
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-4 lg:pl-6">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-xs uppercase tracking-widest text-terracotta">Escena 03</span>
+                <span class="h-px flex-1 bg-stroke-warm"></span>
+                <span class="font-mono text-xs text-ink-muted">El robo del tiempo</span>
+              </div>
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-ink leading-snug">
+                Siempre ocupado, nunca presente
+              </h3>
+              <p class="text-base sm:text-lg text-ink-muted leading-relaxed text-pretty">
+                Llenas la semana de reuniones, favores y distracciones. Confundes estar ocupado con vivir con sentido. Y cuando miras atrás, sientes que los días se te escapan entre las manos en cosas intrascendentes.
+              </p>
+            </div>
+          </article>
+
+          <!-- ESCENA 4 (Texto Izquierda / Imagen Derecha) -->
+          <article class="scrolly-reveal grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 order-2 lg:order-1 flex flex-col gap-4 lg:pr-6">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-xs uppercase tracking-widest text-terracotta">Escena 04</span>
+                <span class="h-px flex-1 bg-stroke-warm"></span>
+                <span class="font-mono text-xs text-ink-muted">Aprobación y conflicto</span>
+              </div>
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-ink leading-snug">
+                El peso del «qué dirán» y las personas difíciles
+              </h3>
+              <p class="text-base sm:text-lg text-ink-muted leading-relaxed text-pretty">
+                Dejas de hacer o decir lo que realmente quieres por miedo a la opinión ajena. Y cuando te cruzas con alguien difícil o provocador, permites que su actitud desbalancee tu templanza y te arrastre a responder igual.
+              </p>
+            </div>
+            <div class="lg:col-span-6 order-1 lg:order-2 rounded-xl overflow-hidden border border-stroke-warm shadow-md bg-parchment">
+              <img src="assets/intro/image_5.png" alt="Ilustración conceptual de una persona sosteniendo múltiples máscaras" class="w-full aspect-[4/3] object-cover">
+            </div>
+          </article>
+
+          <!-- ESCENA 5 (Imagen Izquierda / Texto Derecha) -->
+          <article class="scrolly-reveal grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 rounded-xl overflow-hidden border border-stroke-warm shadow-md bg-parchment">
+              <img src="assets/intro/image_6.png" alt="Persona mirando caer la lluvia detrás de un vidrio con una computadora bloqueada" class="w-full aspect-[4/3] object-cover">
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-4 lg:pl-6">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-xs uppercase tracking-widest text-terracotta">Escena 05</span>
+                <span class="h-px flex-1 bg-stroke-warm"></span>
+                <span class="font-mono text-xs text-ink-muted">Desgaste inútil</span>
+              </div>
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-ink leading-snug">
+                Pelear contra la lluvia y el pasado
+              </h3>
+              <p class="text-base sm:text-lg text-ink-muted leading-relaxed text-pretty">
+                Te enfadas cuando falla la computadora, cuando llueve, cuando algo sale mal o por un error del pasado que ya no puedes cambiar. Atacas cosas que no tienen voluntad propia, y terminas más agotado que al principio.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ACTO 2: EL QUIEBRE DEL MITO (TRANSICIÓN EMOCIONAL)
+           ==================================================================== -->
+      <section id="acto-2-quiebre" class="relative bg-charcoal text-ivory py-24 border-b border-stroke-dark overflow-hidden">
+        <img src="assets/intro/image_7.png" alt="Patio de piedra clásico con luz natural sobre agua en calma" class="absolute inset-0 w-full h-full object-cover opacity-35">
+        <div class="absolute inset-0 bg-gradient-to-b from-charcoal/90 via-charcoal/75 to-charcoal/95"></div>
+
+        <div class="relative max-w-[1040px] mx-auto px-8 flex flex-col gap-10">
+          <div class="flex flex-col gap-4 max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-terracotta-light">Acto II · El Quiebre del Mito</span>
+            <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-ivory leading-tight text-balance">
+              El problema no es que sientas rabia, miedo o ansiedad.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="p-7 rounded-xl bg-charcoal-card/90 border border-stroke-dark flex flex-col gap-3">
+              <span class="material-symbols-outlined text-terracotta-light text-[24px]" aria-hidden="true">do_not_disturb_on</span>
+              <h3 class="font-serif text-2xl font-semibold text-ivory">No es frialdad</h3>
+              <p class="text-sm sm:text-base text-ivory-muted leading-relaxed text-pretty">
+                El estoicismo <strong>NO</strong> consiste en reprimir lo que sientes, poner cara de piedra ni volverte frío ante la vida.
+              </p>
+            </article>
+
+            <article class="p-7 rounded-xl bg-charcoal-card/90 border border-stroke-dark flex flex-col gap-3">
+              <span class="material-symbols-outlined text-terracotta-light text-[24px]" aria-hidden="true">favorite</span>
+              <h3 class="font-serif text-2xl font-semibold text-ivory">Sentir es humano</h3>
+              <p class="text-sm sm:text-base text-ivory-muted leading-relaxed text-pretty">
+                Cuando alguien te pita en una rotonda o recibes un golpe duro, el pinchazo de rabia o dolor llega solo. No hay virtud en lo que no se siente.
+              </p>
+            </article>
+
+            <article class="p-7 rounded-xl bg-olive border border-olive-soft/30 flex flex-col gap-3">
+              <span class="material-symbols-outlined text-ivory text-[24px]" aria-hidden="true">spa</span>
+              <h3 class="font-serif text-2xl font-semibold text-ivory">La verdadera libertad</h3>
+              <p class="text-sm sm:text-base text-ivory-muted leading-relaxed text-pretty">
+                Empieza cuando dejas de ser esclavo de tus reacciones impulsivas y entrenas tu mente cada día (<em>askêsis</em>) para recuperar la serenidad (<em>ataraxia</em>) y vivir con propósito (<em>eudaimonía</em>).
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ACTO 3: LA PROMESA PRÁCTICA (LO QUE VAS A ENTRENAR AQUÍ)
+           ==================================================================== -->
+      <section id="acto-3-entrenamiento" class="bg-parchment text-ink py-20 border-b border-stroke-warm">
+        <div class="max-w-[1200px] mx-auto px-8 flex flex-col gap-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="max-w-2xl flex flex-col gap-3">
+              <span class="font-mono text-xs uppercase tracking-widest text-olive">Acto III · La Práctica Diaria</span>
+              <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-ink leading-tight text-balance">
+                Lo que vas a entrenar dentro de La Ciudadela Interior
+              </h2>
+            </div>
+            <p class="text-sm sm:text-base text-ink-muted max-w-md text-pretty">
+              De la reflexión filosófica a herramientas interactivas pensadas para los 10 segundos decisivos de cada día.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <article class="p-7 rounded-xl bg-stone border border-stroke-warm flex items-start gap-4">
+              <span class="w-11 h-11 rounded-lg bg-olive text-ivory flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gps_fixed</span>
+              </span>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-serif text-2xl font-semibold text-ink">Dominar la Dicotomía del Control</h3>
+                <p class="text-sm sm:text-base text-ink-muted leading-relaxed text-pretty">
+                  Enfocar el 100% de tu energía en tu preparación y tus decisiones (tu arco), soltando el resultado final (el viento).
+                </p>
+              </div>
+            </article>
+
+            <article class="p-7 rounded-xl bg-stone border border-stroke-warm flex items-start gap-4">
+              <span class="w-11 h-11 rounded-lg bg-olive text-ivory flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">hourglass_top</span>
+              </span>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-serif text-2xl font-semibold text-ink">Gestionar tu tiempo como Séneca</h3>
+                <p class="text-sm sm:text-base text-ink-muted leading-relaxed text-pretty">
+                  Limpiar tu agenda de lo innecesario, salir del piloto automático y priorizar lo esencial con intención.
+                </p>
+              </div>
+            </article>
+
+            <article class="p-7 rounded-xl bg-stone border border-stroke-warm flex items-start gap-4">
+              <span class="w-11 h-11 rounded-lg bg-terracotta text-ivory flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">visibility</span>
+              </span>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-serif text-2xl font-semibold text-ink">Frenar la ira y el juicio apresurado</h3>
+                <p class="text-sm sm:text-base text-ink-muted leading-relaxed text-pretty">
+                  Aplicar las tres disciplinas de Epicteto (Deseo, Acción y Asentimiento) antes de creerle a tu primera impresión.
+                </p>
+              </div>
+            </article>
+
+            <article class="p-7 rounded-xl bg-stone border border-stroke-warm flex items-start gap-4">
+              <span class="w-11 h-11 rounded-lg bg-terracotta text-ivory flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_stories</span>
+              </span>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-serif text-2xl font-semibold text-ink">Construir hábitos reales</h3>
+                <p class="text-sm sm:text-base text-ink-muted leading-relaxed text-pretty">
+                  Simuladores interactivos, Diario Estoico, método <em>Kephalaia</em> y lecturas comentadas para transformar tu mentalidad día a día.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ACTO 4: EL PUENTE HACIA EL CURSO Y EL CAMPUS
+           ==================================================================== -->
+      <section id="acto-4-puente" class="relative bg-olive text-ivory py-24 overflow-hidden">
+        <img src="assets/intro/image_8.png" alt="Columnata clásica de la Stoa Poikilé" class="absolute inset-0 w-full h-full object-cover opacity-20">
+        <div class="absolute inset-0 bg-gradient-to-r from-olive/95 via-olive/85 to-charcoal/90"></div>
+
+        <div class="relative max-w-[960px] mx-auto px-8 text-center flex flex-col items-center gap-6">
+          <span class="font-mono text-xs uppercase tracking-widest text-ivory-muted">Acto IV · Tu Siguiente Paso</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-ivory leading-tight text-balance">
+            El estoicismo no es aguantar en silencio ni volverse frío; es entrenar tu mente para ser libre ante lo inevitable.
+          </h2>
+          <p class="text-lg text-ivory-muted max-w-2xl">
+            Explora el temario completo de 3 temporadas o cruza el pórtico hacia el Campus del Estudiante para probar los ejercicios interactivos.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-4 pt-3">
+            <a href="curso.html" class="inline-flex items-center gap-2.5 px-7 py-4 rounded bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors shadow-lg">
+              <span>Explorar el temario del curso</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="campus.html" class="inline-flex items-center gap-2.5 px-7 py-4 rounded border border-ivory/50 bg-charcoal/50 text-ivory font-semibold text-sm hover:bg-ivory hover:text-charcoal transition-colors">
+              <span>Entrar al Campus del Estudiante</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-charcoal text-ivory-muted border-t border-stroke-dark py-8">
+      <div class="max-w-[1280px] mx-auto px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+        <span>La Ciudadela Interior · Prokoptôn — Estoicismo Práctico</span>
+        <span>Lima, Perú · Acceso de por vida</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    /* Barra de progreso de lectura + parallax sutil en el Hero */
+    window.addEventListener('scroll', function () {
+      var doc = document.documentElement;
+      var scrollTop = doc.scrollTop || document.body.scrollTop;
+      var scrollHeight = doc.scrollHeight - doc.clientHeight;
+      var pct = scrollHeight > 0 ? Math.min(100, (scrollTop / scrollHeight) * 100) : 0;
+      var bar = document.getElementById('scroll-progress-bar');
+      if (bar) bar.style.width = pct.toFixed(1) + '%';
+
+      var heroImg = document.getElementById('hero-parallax-img');
+      if (heroImg && scrollTop < 900) {
+        heroImg.style.transform = 'translateY(' + (scrollTop * 0.14).toFixed(1) + 'px)';
+      }
+    }, { passive: true });
+  </script>
+
+
+</body></html>
