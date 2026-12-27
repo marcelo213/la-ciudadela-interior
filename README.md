@@ -2,7 +2,7 @@
 
 Plataforma web **Full-Stack** de venta y campus interactivo (LMS) para un curso de **Estoicismo Práctico**, construida integrando **4 pantallas editoriales de Google Stitch** con **HTML5, Tailwind CSS, JavaScript Vanilla (ES6+)** y backend real en **Supabase (Auth + PostgreSQL + Row Level Security)**.
 
-> **Demo en vivo:** _(Agrega aquí tu URL de Vercel cuando despliegues este proyecto)_
+> **Demo en vivo:** https://la-ciudadela-interior.vercel.app
 
 ## Flujo completo de la plataforma (4 páginas conectadas)
 
