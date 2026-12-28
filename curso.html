@@ -59,10 +59,21 @@
     </header>
 
     <main class="flex-1">
-      <!-- ESCENA 1: PORTADA WIDESCREEN FULL-BLEED -->
+      <!-- ESCENA 1: PORTADA WIDESCREEN FULL-BLEED CON VIDEO CINEMATOGRÁFICO (HIGGSFIELD AI) -->
       <section id="escena-1" class="relative min-h-[640px] flex items-end border-b border-stroke overflow-hidden">
-        <img src="assets/curso/image_1.png" alt="Columnata clásica de la Stoa Poikilé iluminada en oro" class="absolute inset-0 w-full h-full object-cover opacity-60">
-        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/70 to-obsidian/20"></div>
+        <video
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+          poster="assets/curso/image_1.png"
+          aria-label="Video cinematográfico de busto estoico de Marco Aurelio iluminado en oro"
+          class="absolute inset-0 w-full h-full object-cover opacity-75"
+        >
+          <source src="assets/hero-estoico.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/60 to-obsidian/15"></div>
         <div class="relative max-w-[1280px] mx-auto w-full px-8 py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div class="lg:col-span-8 flex flex-col gap-5">
             <span class="self-start px-3.5 py-1.5 rounded-full bg-obsidian-card/85 border border-gold/50 font-mono text-xs uppercase tracking-[0.22em] text-gold">
