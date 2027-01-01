@@ -415,25 +415,85 @@
            ==================================================================== -->
       <section id="acto-4-puente" class="relative bg-olive text-ivory py-24 overflow-hidden">
         <img src="assets/intro/image_8.png" alt="Columnata clásica de la Stoa Poikilé" class="absolute inset-0 w-full h-full object-cover opacity-20">
-        <div class="absolute inset-0 bg-gradient-to-r from-olive/95 via-olive/85 to-charcoal/90"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-olive/95 via-olive/85 to-charcoal/95"></div>
 
-        <div class="relative max-w-[960px] mx-auto px-8 text-center flex flex-col items-center gap-6">
-          <span class="font-mono text-xs uppercase tracking-widest text-ivory-muted">Acto IV · Tu Siguiente Paso</span>
-          <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-ivory leading-tight text-balance">
-            El estoicismo no es aguantar en silencio ni volverse frío; es entrenar tu mente para ser libre ante lo inevitable.
-          </h2>
-          <p class="text-lg text-ivory-muted max-w-2xl">
-            Explora el temario completo de 3 temporadas o cruza el pórtico hacia el Campus del Estudiante para probar los ejercicios interactivos.
-          </p>
-          <div class="flex flex-wrap items-center justify-center gap-4 pt-3">
-            <a href="curso.html" class="inline-flex items-center gap-2.5 px-7 py-4 rounded bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors shadow-lg">
-              <span>Explorar el temario del curso</span>
-              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
-            </a>
-            <a href="campus.html" class="inline-flex items-center gap-2.5 px-7 py-4 rounded border border-ivory/50 bg-charcoal/50 text-ivory font-semibold text-sm hover:bg-ivory hover:text-charcoal transition-colors">
-              <span>Entrar al Campus del Estudiante</span>
-              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
-            </a>
+        <div class="relative max-w-[1200px] mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+          <!-- Columna Izquierda: Mensaje de cierre + invitación al curso -->
+          <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left gap-6">
+            <span class="font-mono text-xs uppercase tracking-widest text-ivory-muted">Acto IV · Tu Siguiente Paso</span>
+            <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-ivory leading-tight text-balance">
+              El estoicismo no es aguantar en silencio ni volverse frío; es entrenar tu mente para ser libre ante lo inevitable.
+            </h2>
+
+            <blockquote class="border-l-2 border-terracotta-light/80 pl-4 py-1 text-left max-w-xl">
+              <p class="font-serif italic text-xl sm:text-2xl text-ivory leading-snug">
+                «La felicidad de tu vida depende de la calidad de tus pensamientos.»
+              </p>
+              <footer class="font-mono text-[11px] uppercase tracking-widest text-terracotta-light mt-1">
+                Marco Aurelio · Meditaciones
+              </footer>
+            </blockquote>
+
+            <p class="text-lg text-ivory-muted max-w-2xl text-pretty">
+              Explora el temario completo de 3 temporadas o cruza el pórtico hacia el Campus del Estudiante para probar los ejercicios interactivos.
+            </p>
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+              <a href="curso.html" class="inline-flex items-center gap-2.5 px-7 py-4 rounded bg-terracotta text-ivory font-semibold text-sm hover:bg-terracotta-dark transition-colors shadow-lg">
+                <span>Explorar el temario del curso</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="campus.html" class="inline-flex items-center gap-2.5 px-7 py-4 rounded border border-ivory/50 bg-charcoal/50 text-ivory font-semibold text-sm hover:bg-ivory hover:text-charcoal transition-colors">
+                <span>Entrar al Campus del Estudiante</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Video vertical 9:16 de cuerpo entero de Marco Aurelio -->
+          <div class="lg:col-span-5 flex flex-col items-center gap-3">
+            <figure class="w-full max-w-[330px] sm:max-w-[360px] flex flex-col items-center gap-3">
+              <div class="relative w-full aspect-[9/16] rounded-2xl overflow-hidden bg-charcoal border border-terracotta-light/45 shadow-2xl ring-1 ring-ivory/10">
+                <video
+                  id="ma-cierre-video"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                  poster="assets/intro/marco-aurelio-poster.jpg"
+                  aria-label="Video de Marco Aurelio de cuerpo entero en la cima de un monte al atardecer"
+                  class="w-full h-full object-cover"
+                >
+                  <source src="assets/intro/marco-aurelio-cierre.mp4" type="video/mp4">
+                </video>
+                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-charcoal/90 via-charcoal/30 to-transparent pointer-events-none"></div>
+
+                <div class="absolute inset-x-3 bottom-3 flex items-center justify-between gap-2">
+                  <button
+                    id="ma-audio-toggle"
+                    type="button"
+                    aria-pressed="false"
+                    aria-label="Activar sonido del video de Marco Aurelio"
+                    class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-charcoal/85 border border-terracotta-light/50 text-ivory text-xs font-medium backdrop-blur-md hover:bg-terracotta hover:border-terracotta transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta-light"
+                  >
+                    <span id="ma-audio-icon" class="material-symbols-outlined text-[16px] text-terracotta-light" aria-hidden="true">volume_off</span>
+                    <span id="ma-audio-label">Activar sonido</span>
+                  </button>
+
+                  <button
+                    id="ma-play-toggle"
+                    type="button"
+                    aria-label="Pausar video de Marco Aurelio"
+                    class="w-9 h-9 rounded-full bg-charcoal/85 border border-ivory/30 text-ivory flex items-center justify-center backdrop-blur-md hover:border-ivory transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory"
+                  >
+                    <span id="ma-play-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">pause</span>
+                  </button>
+                </div>
+              </div>
+              <figcaption class="font-mono text-[11px] uppercase tracking-widest text-ivory-muted text-center">
+                Marco Aurelio · Activa el sonido para escuchar la cita
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -463,6 +523,71 @@
         heroImg.style.transform = 'translateY(' + (scrollTop * 0.14).toFixed(1) + 'px)';
       }
     }, { passive: true });
+
+    /* Controles de audio y reproducción del video final de Marco Aurelio */
+    (function () {
+      var video = document.getElementById('ma-cierre-video');
+      var audioBtn = document.getElementById('ma-audio-toggle');
+      var audioIcon = document.getElementById('ma-audio-icon');
+      var audioLabel = document.getElementById('ma-audio-label');
+      var playBtn = document.getElementById('ma-play-toggle');
+      var playIcon = document.getElementById('ma-play-icon');
+      if (!video || !audioBtn || !playBtn) return;
+
+      var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReducedMotion) {
+        video.removeAttribute('autoplay');
+        video.pause();
+        if (playIcon) playIcon.textContent = 'play_arrow';
+        playBtn.setAttribute('aria-label', 'Reproducir video de Marco Aurelio');
+      }
+
+      var hasRestartedWithSound = false;
+      function syncAudioUI() {
+        var muted = video.muted;
+        audioBtn.setAttribute('aria-pressed', muted ? 'false' : 'true');
+        audioBtn.setAttribute('aria-label', muted ? 'Activar sonido del video de Marco Aurelio' : 'Silenciar video de Marco Aurelio');
+        if (audioIcon) audioIcon.textContent = muted ? 'volume_off' : 'volume_up';
+        if (audioLabel) audioLabel.textContent = muted ? 'Activar sonido' : 'Silenciar';
+      }
+
+      function syncPlayUI() {
+        var paused = video.paused;
+        if (playIcon) playIcon.textContent = paused ? 'play_arrow' : 'pause';
+        playBtn.setAttribute('aria-label', paused ? 'Reproducir video de Marco Aurelio' : 'Pausar video de Marco Aurelio');
+      }
+
+      audioBtn.addEventListener('click', function () {
+        if (video.muted) {
+          video.muted = false;
+          if (!hasRestartedWithSound) {
+            video.currentTime = 0;
+            hasRestartedWithSound = true;
+          }
+          var p = video.play();
+          if (p && typeof p.catch === 'function') p.catch(function () {});
+        } else {
+          video.muted = true;
+        }
+        syncAudioUI();
+        syncPlayUI();
+      });
+
+      playBtn.addEventListener('click', function () {
+        if (video.paused) {
+          var p = video.play();
+          if (p && typeof p.catch === 'function') p.catch(function () {});
+        } else {
+          video.pause();
+        }
+        syncPlayUI();
+      });
+
+      video.addEventListener('play', syncPlayUI);
+      video.addEventListener('pause', syncPlayUI);
+      syncAudioUI();
+      syncPlayUI();
+    })();
   </script>
 
 
